@@ -1,0 +1,6 @@
+# Sec. 3.01.150. Natural gas—Adjustment of volumetric rate.
+
+The volumetric rate shall be recalculated annually by the city beginning January 1, 2000, based upon the settlement prices. The volumetric rate calculation form on file with the city clerk and incorporated herein by reference shall be used for the recalculation of the volumetric rate. The recalculation shall be effective each January 1st and shall be based on settlement prices for the twelve month period beginning in July of the second preceding year and ending in June of the preceding year. For the fifteenth day of each month during said twelve month period, the settlement prices for the next twelve months will be summed and divided by twelve to determine an average settlement price. The average settlement prices for each of the twelve months shall then be
+summed and divided by twelve and multiplied by five percent to obtain the volumetric rate to be effective January 1st of the next succeeding year. The volumetric rate shall be calculated in July annually by the city and shall be effective upon filing of the completed volumetric rate calculation form with the city clerk without the requirement of amendment of the ordinance codified in Sections 3.01.110 through 3.01.200.
+
+(Ord. No. 43-969 § 5)
