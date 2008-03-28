@@ -1,0 +1,11 @@
+# Sec. 2.04.035. Signing of documents.
+
+(a) The mayor may delegate to the city manager the authority to sign or execute all documents and instruments in the name of the city manager which the mayor is authorized to sign or execute by law, council action or custom; provided that, such delegation shall not pertain to ordinances. Such delegation of authority shall be in writing under oath and a copy shall be filed with the city clerk; such delegation may also be accomplished according to policy adopted by city council. The delegation shall specify the nature of the documents and instruments, which the city manager is authorized to sign and the circumstances under which such authority may be exercised.
+
+(b) The mayor may delegate to the city manager, the city clerk, or any designee of the city manager or city clerk, the authority to place a facsimile signature of the mayor upon documents and instruments which the mayor is authorized to sign by law, council action or custom; provided that, such delegation shall not pertain to ordinances and documents required to be notarized. The delegation of authority shall be in writing under oath and filed with the city clerk; such delegation may also be accomplished according to policy adopted by the council. The delegation shall specify the nature of the documents and instruments upon which a facsimile signature may be placed and the circumstances under which such authority may be exercised.
+
+(c) The delegation of authority to sign or execute documents and instruments under subsections (a) and (b) is personal to the mayor and shall terminate at the end of the term or occurrence of a vacancy in the office of the mayor. The delegation under this section may be terminated in whole or part at any time in writing by the mayor or by action of the city council.
+
+(d) This section shall be construed broadly so as to effectuate its general public purpose for efficiency and to give legal effect to the actions of the city council and the mayor. Nothing in this section shall be construed to limit the authority of city officials to use facsimile signatures under the Uniform Facsimile Signature of Public Officials Act or digital signatures under the Kansas Digital Signature Act. (Ord. No. 47-858, § 8, 3-28-08)
+
+---
