@@ -1,0 +1,8 @@
+# Sec. 2.04.400. Investigation and action on complaints.
+
+(a) INVOLVING MUNICIPAL POLICIES. All complaints involving municipal policies shall be referred to the city council for appropriate action and, except in the most unusual cases, such action shall be preceded by report and recommendation of the city manager, who shall have been given ample opportunity and time in which to investigate and to render a report in connection with such complaint.
+
+(b) INVOLVING CHARGES OF UNFAIR, ETC., HEARINGS. All complaints involving charges of unfair hearings or improper hearings or inadequate hearings before advisory boards and commissions shall be referred immediately to the particular board or commission concerned for a rehearing except when other procedures are provided by this Code or state statute; provided, however, that such referral shall be accompanied by a written statement from the person complaining of such improper hearing, which statement shall delineate the specific charges in order that the particular board or commission concerned may be able to take appropriate action.
+
+(c) RELATIVE TO CITY MANAGEMENT. All complaints with respect to the management of the city shall be referred to the city manager for the necessary or appropriate action in each individual case. In the case of those complaints involving the management of the city wherein the council desires further information, the city manager when so requested by a majority (four) of the council shall be given adequate time in which to make the necessary investigation and report back to the council.
+(Ord. No. 23-264 § 36; Ord. No. 47-858, § 47, 3-28-08)
