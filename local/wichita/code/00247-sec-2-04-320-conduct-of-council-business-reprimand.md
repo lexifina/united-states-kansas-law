@@ -1,0 +1,3 @@
+# Sec. 2.04.320. Conduct of council business—Reprimand.
+
+In the event of indecorous behavior or improper conduct during council meetings or in the events remarks do not cease when ruled out of order by the chair, the presiding officer shall be obliged to issue a formal reprimand and to instruct the city clerk to include such reprimand as part of the official minutes of the meeting. In the event the presiding officer fails to issue a reprimand when such action is appropriate, any member of the council may move such a reprimand, which if approved by a majority (four) of the council, the presiding officer shall direct the city clerk to record the reprimand as a matter for record in the official minutes of the meeting. (Ord. No. 47-858, § 39, 3-28-08)
