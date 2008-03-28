@@ -1,0 +1,7 @@
+# Sec. 2.04.260. Conduct of council business—Attendance.
+
+All members shall attend all meetings of the council excepting only when they are unable to do so because of illness, absence from the city or unavoidable press of other business. Members shall be prompt in attendance and those members who are tardy shall not be privileged to review actions taken prior to their attendance. Members shall refrain from absenting themselves from council meetings in order to influence voting, to delay business of the city, to make it impossible for the council to proceed in an orderly manner or otherwise to impose restrictions on the council. Members shall advise either the mayor or the city manager at least twenty-four hours in advance, except in the most unusual cases, of their intention to be absent and shall advise either the mayor or the city manager when they will be available at a later date in order that meetings may be adjourned to specific dates if necessary. Members shall accord each other the same courtesy and consideration in absences that they might request for themselves and shall not ask that any city business be delayed because of their absence from meetings except under the most unusual circumstances.
+
+Member shall not leave the city council bench or the city council meetings except as they shall be excused for cause by the presiding officer. Members shall refrain from coming and going throughout city council meetings and from unnecessary or undue interruption of the meetings by repeated absences from the bench.
+
+(Ord. No. 47-858, § 33, 3-28-08)
