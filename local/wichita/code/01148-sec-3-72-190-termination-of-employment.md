@@ -1,0 +1,5 @@
+# Sec. 3.72.190. Termination of employment.
+
+(1) It shall be unlawful for any agency that employs a private security officer, upon the termination such person’s employment, to fail to immediately notify the police department of such termination and to collect the person’s permit and surrender it to the police department. If for any reason such agency is unable to collect a permit upon termination of a private security officer, notification of the police department shall be made in writing within ten days explaining in full detail why the permit was not collected.
+
+(2) It is unlawful for any private security officer regulated by the provisions of this chapter to fail to immediately surrender such person’s permit upon termination of his or her employment as a private security officer. If the agency that employed the private security officer fails to collect the person’s permit as required in subsection (1) herein, the person shall be responsible for turning in his or her permit to the police department. (Ord. No. 47-918, § 21, 6-24-08)
