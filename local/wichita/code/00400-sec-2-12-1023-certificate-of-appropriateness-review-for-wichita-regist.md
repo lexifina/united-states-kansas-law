@@ -1,0 +1,26 @@
+# Sec. 2.12.1023. Certificate of Appropriateness Review for Wichita Register Historic Properties and Wichita Register Historic Districts.
+
+The following procedures/requirements apply to Certificate of Appropriateness review:
+
+(a) [Permit.] A permit for any project affecting a Wichita Register Historic Property, or a building, site, land, area, object, or structure within a Wichita Register Historic District shall not be issued to any applicant by the Office of Central Inspection unless an application for a Certificate of Appropriateness has first been reviewed and approved by either the preservation staff, the Historic Preservation Board and/or the City Council. Projects not requiring a permit, but which propose to alter features which have been defined in a district’s preservation guidelines as requiring protection, shall require a Certificate of Appropriateness application. Projects which will or have the potential to damage or destroy historic features of a Wichita Register Historic Property, or any building, site, land, area, object, or structure which is located within a Wichita Register Historic District shall be subject to Certificate of Appropriateness review.
+
+(b) [Requirements.] When applying for a Certificate of Appropriateness, the applicant shall provide plans, specifications or other documentation pertaining to the work as required on board-adopted application forms. A completed Certificate of Appropriateness application and accompanying materials must be submitted to the Metropolitan Area Planning Department. Preservation staff or design review committee will review the application and determine if the proposed work is a major or minor project. Such application must be submitted no less than fifteen (15) days prior to the scheduled meeting of the Historic Preservation Board.
+
+(c) Notice of Hearing: For major projects, the applicant shall place a sign(s) on the property(ies) informing the general public that a public hearing will be held on a specific date concerning the proposed alterations of the property. The sign(s) shall be provided by the City, and placed in a location(s) designated by the City. Such sign(s) must be placed on the property (ies) for a period of no less than ten (10) days prior to the Historic Preservation Board meeting.
+
+(d) [Major Projects] A Certificate of Appropriateness for a major project shall receive preliminary review by the design review committee or preservation staff. Preservation staff or the committee shall then report and make a recommendation to the board. The board shall review the application and recommend approval, approval with conditions, or denial within thirty days of the receipt of the application. Preservation staff shall notify the applicant of the board’s decision and provide a copy to the Office of Central Inspection and the applicant. If an appeal of the board’s decision is filed, by the applicant or any interested party, with the preservation staff within seven (7) business days of the board’s decision, the Certificate of
+(e) Final inspection is to be made by the Office of Central Inspection when all demolition related debris, contaminated soil, paving, concrete, foundations, and utilities have been removed from the property and disposed of properly.
+
+(f) Failure to complete. In the event the certificate holder fails to complete the demolition within the time established by the date set by subsection (d), or abandons the project site, the Office of Central Inspection shall inspect the demolition site to determine the extent of work yet to be completed. The Superintendent of Central Inspection may issue an order to complete, as provided for in subsection (g).
+
+(g) Order to complete. An order to complete may be issued by the Superintendent of Central Inspection in the event a demolition project is either abandoned or not completed in the allotted time. This order shall be posted on site and copies sent to owner of record, contractor, and lienholder. For the purpose of this section, lienholder shall include the bonding company and insurer, if any. An order to complete shall be issued in accordance with provisions for unsafe buildings or structures in the Uniform Building Code.
+
+(h) If the order to complete is not complied with within the allotted time, the Superintendent of Central Inspection shall forfeit the bond, the proceeds of such bond shall be paid into the general fund.
+
+(i) The City Council, on appeal of the decision of the Historic Preservation Board, may approve the Certificate of Appropriateness if it determines that feasible and prudent alternatives do not exist to the alteration, demolition or moving of the proposed project.
+
+(j) The City Council may deny the Certificate of Appropriateness if it determines that in the interest of preserving historical values, the Wichita Register Historic Property, or building, site, land, area, object, or structure within a Wichita Register Historic District should not be demolished, moved or altered.
+
+(k) In the event of an emergency demolition of a Wichita Register Historic Property, or a building, site, land, area, object, or structure within a Wichita Register Historic District, Office of Central Inspection staff shall notify the preservation staff as soon as possible.
+
+(Ord. No. 42-645; Ord. No. 48-301, § 11, 3-24-09)
