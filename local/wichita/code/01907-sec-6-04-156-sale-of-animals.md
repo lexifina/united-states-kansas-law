@@ -1,0 +1,5 @@
+# Sec. 6.04.156. Sale of animals.
+
+It is unlawful for any person to offer any animal for sale, or to sell, exchange, barter or give away, or to accept any animal on any property not owned or rented by the seller or buyer unless the property is a pet shop, animal shelter licensed by the State of Kansas, or that property is licensed for the breeding or sale of animals and is in compliance with all City of Wichita zoning and licensing regulations. No person shall sell, barter, exchange, give away or accept animals on any shelter property unless authorized by the director. All printed documents, electronic or print media, advertisements, radio, and video, pertaining to the sale, exchange, or transfer of dogs for or produced by licensed breeders shall include the name of the breeder and his or her City of Wichita breeder license number. Violations of any provision of this section shall be considered a misdemeanor.
+
+(Ord. No. 47-695, § 23, 12-4-07; Ord. No. 48-300, § 17, 3-24-09, eff. 7-1-09)
