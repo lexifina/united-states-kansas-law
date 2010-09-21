@@ -1,0 +1,6 @@
+# Sec. 9.08.095. Hearings—Right of person aggrieved by service of notices.
+
+Any person affected by a notice, which has been issued pursuant to Section 9.08.090 who is aggrieved thereby, and who believes the same to be contrary to the policies or regulations of the City, may request and shall be granted an informal hearing on the matter before the Director or his or her designated representative. Such person shall file, in the Department of Parks and Recreation, a written request for such informal hearing and set forth a brief statement of the grounds therefor,
+within ten days after the day notice was served. Upon receipt of such request, the Director shall set a time and place for the informal hearing and shall give written notice thereof. At such informal hearing, the individual shall be given an opportunity to be heard and to show why such notice should be modified or withdrawn. The informal hearing shall be commenced not later than ten days after the day on which the request was filed; provided that upon application of the individual, the Director may postpone the date of the informal hearing for a reasonable time beyond such ten day period, if in his or her judgment the individual has submitted a good and sufficient reason for such postponement.
+
+(Ord. No. 48-824, § 13, 9-21-2010)
