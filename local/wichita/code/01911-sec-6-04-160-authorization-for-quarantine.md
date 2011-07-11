@@ -1,0 +1,5 @@
+# Sec. 6.04.160. Authorization for quarantine.
+
+The Chief of Police or designee shall advise the City Manager, who shall report to the Mayor in the event a potential outbreak of rabies is suspected in the dog or cat population in the city. If the Mayor concurs with the Chief of Police or designee that the danger of the public safety from rabid animals is reasonably imminent, the Mayor is hereby authorized and it shall be his or her duty to issue a quarantine proclamation ordering persons owning, keeping or harboring any dog or cat to muzzle the same and/or confine it as provided in this chapter for such time as may be specified in such quarantine proclamation. Upon the issuance of such proclamation by the Mayor, any dogs, cats or other animals capable of transmitting rabies found running at large during the time specified by the Mayor in his quarantine proclamation may be killed by any officer of the city under procedures established by the Chief of Police or designee.
+
+(Ord. No. 47-695, § 24, 12-4-07; Ord. No. 49-010, § 23, 5-24-2011; Ord. No. 49-010(Corr. Copy), § 23, 7-11-2011)
