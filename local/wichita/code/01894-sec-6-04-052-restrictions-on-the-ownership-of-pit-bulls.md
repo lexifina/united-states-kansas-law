@@ -1,0 +1,20 @@
+# Sec. 6.04.052. Restrictions on the ownership of Pit Bulls.
+
+(a) All adult pit bulls within the City of Wichita are required to have an identification microchip implanted in the dog traceable to the current owner and registered with the City of Wichita. Such microchip information shall be included in the dog’s annual license application with the City of Wichita. The owner, keeper or harborer shall pay all costs associated with the microchip procedure.
+
+(b) It shall be unlawful for any person to own, keep or harbor an adult unaltered Pit Bull, unless such person is licensed as a dog breeder pursuant to section 6.04.155. No licensed dog breeder shall own, keep or harbor more than two unaltered adult Pit Bulls. Such dogs must be micro-chipped as required by this title. The provisions of this section shall not apply to any unaltered Pit Bull which was located within the City of Wichita as of July 1, 2009, and such dog was being utilized as: (1) a service dog to accommodate an individual with a disability recognized by the Americans with Disabilities Act, or (2) a show dog which has been certified to have been shown in a qualified show by December 31, 2009. No person shall own more than two such service dogs or show dogs, unless otherwise exempted in this title. Any person who owns such a show dog shall be required by March 31, 2010 to obtain a waiver from the Chief of Police or designee in order to retain the unaltered status of the Pit Bull. Such waiver shall be renewed on an annual basis under the guidelines specified by the Chief of Police or designee and shall cost the sum of $50.00 per waiver per year. Waivers can be revoked by the Chief of Police or designee pursuant to the provisions of 6.04.157. Any such service dog or show dog must be micro-chipped as required by this title. Sterilization of a Pit Bull described in this section, shall not be required upon certification, presented to the Supervisor of Animal Control, by a veterinarian licensed by the state of Kansas, that such sterilization would be injurious to such dog due to its health or age.
+
+(c) It shall be unlawful for any person to own, keep or harbor more than two Pit Bulls unless otherwise exempted in this title.
+
+(d) It shall be unlawful for more than two adult Pit Bulls, to be owned, kept, or harbored on the same premises or dwelling.
+(e) Any person who owns a Pit Bull, as of July 1, 2009, shall have six months thereafter, to microchip and surgically sterilize such animal or apply for a breeder’s license pursuant to this title, unless exempted under section (b) above. Sterilization of the Pit Bull shall not be required upon certification, presented to the Supervisor of Animal Control, by a veterinarian licensed by the State of Kansas that such sterilization would be injurious to such dog due to its health or age.
+
+(f) Any person who had a current animal maintenance permit or variance for three or more Pit Bulls, at the time of passage of the ordinance shall be permitted to keep, but not replace such dogs until their number equals no more than two dogs. Such dogs must be registered, micro-chipped and surgically sterilized in accordance with this title, unless otherwise exempted within this title.
+
+(g) Any person aggrieved by the determination of the Chief of Police or designee that a dog is a Pit Bull as defined by section 6.04.010 of this title, shall have the right to appeal such determination as set forth in section 6.04.158.
+
+(h) The provisions of this section shall not apply to dogs which are temporarily located within the City of Wichita for participation in dog shows which are sanctioned by the American Kennel Club, United Kennel Club, the Wichita Kennel Club or the American Dog Breeders Association, or unless otherwise recognized by the Chief of Police or designee.
+
+(i) Any individual who fails to comply with the requirements of this section shall be guilty of a misdemeanor.
+
+(Ord. No. 48-300, § 10, 3-24-09, eff. 7-1-09; Ord. No. 48-583, § 6, 12-22-09; Ord. No. 49-010, § 12, 5-24-11; Ord. No. 49-010(Corr. Copy), § 12, 7-11-11)
