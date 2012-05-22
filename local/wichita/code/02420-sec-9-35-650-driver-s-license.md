@@ -1,0 +1,3 @@
+# Sec. 9.35.650. Driver's license.
+
+No person shall operate a motor vehicle on the AOA of an Airport, unless such individual maintains in his or her possession at all times a current valid motor vehicle driver's license or temporary permit, with appropriate endorsements, for the type of vehicle being operated, issued in accordance with the statutes of the State of Kansas. The operation of motorized 'equipment' not considered 'motor vehicles,' including but not limited to maintenance and construction equipment, tugs, belt loaders, tractors, and snow removal equipment shall be exempt from the requirements of this Section. (Ord. No. 49-273, § 65, 5-22-2012)
