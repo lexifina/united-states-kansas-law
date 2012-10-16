@@ -1,0 +1,14 @@
+# Sec. 4.16.087. Enforcement of required food sales percentage; audits.
+
+Enforcement of the food sale percentages required for drinking establishment/restaurants by the provisions of this Title shall be by both random and regularly scheduled audits of such establishments.
+
+(a) Newly licensed establishments. Every licensee of a newly licensed drinking establishment/restaurant shall be required to provide information as required in subsection (b) herein for an initial audit once the establishment has been in operation for a two month period. Once two months have passed from the date the drinking establishment/restaurant began operations, the licensee shall have an additional fifteen (15) days to remit all information to the City’s licensing section for the final audit.
+
+(b) Audits of any licensed establishment. Information for any audit required by this section shall be submitted on forms approved by the City and shall be sent to the City’s licensing section. Such information will then be forwarded to the Special Investigations Bureau of the Wichita Police Department who shall be responsible for conducting or overseeing the audit process. Information which must be provided shall include, but not be limited to, copies of business records sufficient to demonstrate the total gross revenue during the two months in question for food sales and alcohol sales. Sufficient business records shall be deemed to include, but shall not be limited to, a list of vendors with verifying information, including written authorization from the licensee for any agent or agents of the City to contact vendors directly and obtain information regarding such records, a listing of monthly payments to food vendors and monthly payments to alcohol vendors. For the purposes of any audit required by this section, revenues from the sale of non-alcoholic beverages that are mixed with alcoholic liquor shall be counted as alcohol sales and not as food sales. Revenue from a cover charge, payment or fee to enter or remain in a drinking establishment/restaurant which amount or fee includes any portion or amount for food service or entitles the individual to eat at a buffet or food bar shall not be included as food sales for the purpose of an audit under this section.
+
+Once an audit is requested by the police, the licensee shall have fifteen (15) days to remit all
+$\S$ 4.16.087
+
+required information to the licensing section. Failure to provide the necessary business records as required herein, or the failure of the records provided to demonstrate that the required food sale percentages are being maintained by the establishment will result in the reclassification of the premises from a drinking establishment/restaurant to a drinking establishment, as provided in Section 4.16.095, and any amendments thereto.
+
+(Ord. No. 48-353 § 14, 6-23-09; Ord. No. 49-360 § 2, 10-16-12)
