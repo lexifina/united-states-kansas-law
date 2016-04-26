@@ -1,0 +1,5 @@
+# Sec. 10.20.100. Same—Extra pavement removal required beyond edges of trenches or excavations.
+
+The pavement repair of all street pavement cuts shall include additional pavement removal for a minimum distance of one foot beyond the edges of the dirt excavation. If such dirt cut is made within four feet of an existing pavement joint or patch, excavation shall extend to such joint or patch. Excavations should not include gutter pavement unless necessary. If gutter pavement is disturbed by actual excavation or from compromise of the subgrade/lateral support as determined by the engineer, such curb shall be replaced. Such excavation of pavement shall be done by use of a pavement saw and only after the previous dirt excavation has been backfilled. The dimensions of a pavement cut, as given on the permit, shall include the extra excavation of pavement beyond the edges of the dirt excavation. All material and workmanship shall conform to specifications on file in the office of the city engineer, including the requirements of full-depth sawing.
+
+(Ord. No. 50-182 § 11, 4-26-16)
