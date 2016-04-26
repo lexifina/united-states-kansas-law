@@ -1,0 +1,3 @@
+# Sec. 10.08.177. Water vaults and lines in public rights of way and easements.
+
+The permittee shall be responsible for any maintenance or repairs on water vaults or domestic or fire lines on public property from the property line to, but not including, the first valve located on public right-of-way. In no case, however, shall the city be responsible for repairs or maintenance closer than six feet from the supply-side exterior of the vault wall. The city may maintain, at its discretion, the water meter, pipe, and fittings between and including the inlet and outlet valves. The city engineer will determine the location of the water valve(s) during the plan review process. (Ord. No. 50-177 § 22, 4-26-16)
