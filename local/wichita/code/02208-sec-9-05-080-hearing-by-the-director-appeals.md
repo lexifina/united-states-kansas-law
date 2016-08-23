@@ -1,0 +1,15 @@
+# Sec. 9.05.080. Hearing by the director, appeals.
+
+(a) If a written request for a hearing is made within the ten business day period as provided in sections 9.05.040(d)(10), 9.05.040(h) and 9.05.060(b)(4) of this chapter, then a hearing shall be scheduled within ten business days before the director or a designated hearing officer. The director or hearing officer shall receive evidence, review the facts relevant to the matter being heard and prepare a written order. The order shall be sent by United States mail addressed to the person requesting the hearing within ten business days of the hearing, unless otherwise stated at the hearing. The order shall describe the relevant facts and provide any specific code provision(s) or written review standard(s) being relied upon and any relevant information as deemed necessary by the director or designated hearing officer. The director or designated hearing officer may approve, overrule or modify the decision or determination that is the topic of the hearing request.
+
+(b) The decision of the director or designated hearing officer may be appealed by a party to the hearing by filing with the city clerk a written notice of appeal within ten business days of the date of the written order of the director or designated hearing officer. The notice of appeal shall specify the name and address of the appellant, the date of the hearing from which the appeal is being taken and shall state a factual basis for the appeal. Upon receipt of a complete and filed notice of appeal, the city clerk shall proceed as follows:
+
+(1) If the appeal involves an encroachment occurring upon, below, over or across park property to which title is held in the name of the board of park commissioners pursuant to section 5 of Charter Ordinance No. 125 of this code and amendments thereto, the notice of appeal should be forwarded by the city clerk to the board president, who shall schedule a hearing before the board at the next regularly scheduled board meeting.
+
+(2) If the appeal involves an encroachment occurring upon, below, over or across park property to which title is held in the name of the city pursuant to section 5 of Charter Ordinance No. 125 of this code and amendments thereto, the city clerk shall schedule a hearing before the council no later than thirty days from the date of the filing of the notice of appeal with the city clerk.
+
+(c) Any appeal shall stay any action regarding the violation and/or encroachment or an encroachment permit until the matter is heard by either the board or the council. The board or the council may approve, overrule or modify the decision of the director or designated hearing officer.
+
+(d) The decision of the board or the council may be appealed to the Eighteenth Judicial District Court of the State of Kansas pursuant to K.S.A. 60-2101 and any amendments thereto. Any such appeal to the district court shall not stay action regarding the violation and/or encroachment or the encroachment permit or other determination made or imposed by the board or the council.
+
+(Ord. No. 50-306 § 9, 8-23-16)
