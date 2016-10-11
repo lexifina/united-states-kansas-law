@@ -1,0 +1,4 @@
+# Sec. 10.08.250. Failure to obtain, maintain, or renew permit.
+
+If any Permittee fails to obtain, maintain, or renew a Use Permit, the City shall have the right to remove and dispose of any Encroachment on the easement or Right of Way. If the Encroachment is not an immediate hazard or nuisance, the Permittee may be given thirty (30) days written notice prior to the Encroachment’s removal. No compensation for the value of any Encroachment removed by the City or at the City’s direction shall be given under any circumstances. Any Encroachment existing on the easement or Right of Way without a valid Use Permit, for which the City Engineer has issued a notice to remove by certified mail, after thirty (30) days is deemed abandoned property, which may be disposed of by the City or any party at the City’s direction.
+(Ord. No. 50-177 § 31, 4-26-16; Ord. No. 50-335 § 4, 10-11-16)
