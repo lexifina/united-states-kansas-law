@@ -1,0 +1,5 @@
+# Sec. 10.24.300. Interference with overhead infrastructure, etc.; notice to person owning or controlling; cost of repair.
+
+If any Building will not pass under any overhead infrastructure, including wires, cables, streetlights, signs, or signals, the Person moving such Building shall give at least seventy-two (72) hours’ actual notice to the Person owning or controlling the infrastructure of the intention to move such Building and at least eight (8) hours’ actual notice of the time of the actual moving of such Building. The Person owning or controlling such infrastructure shall then raise, cut, or remove the same for a reasonable length of time for such Building to pass. Such infrastructure shall then, at the infrastructure’s owner’s discretion, be repaired and put in as good condition as before the raising, cutting or removal at the expense of the Person moving such Building. The owner of any overhead infrastructure existing lower than specified by this Code or by any other ordinances of the City must reinstall such infrastructure to current code specifications without charge.
+
+(Ord. No. 50-181 § 32, 4-26-16; Ord. No. 50-338 § 20, 10-11-16)
