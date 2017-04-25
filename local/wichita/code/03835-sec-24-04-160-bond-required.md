@@ -1,0 +1,5 @@
+# Sec. 24.04.160. Bond required.
+
+No license shall be issued to any sign hanger until a bond shall have been filed with the City Clerk in the sum of two thousand (2,000) dollars, such bond to be approved as to form by the City Attorney. Such bond shall be conditioned for the construction and erection of signs in accordance with the ordinances of the City, the provisions of this Title and the laws of the state, and to protect and save the City harmless from any and all claims or demands by reason of any negligence of the sign hanger or the sign hanger’s agents, servants or employees by reason of the erection, demolition, construction, maintenance, repair, removal or defects in or collapse of any sign erected by or under the direction of the sign hanger named in such bond. This obligation shall be a continuing obligation and shall remain in full force and effect until canceled by the principal or surety after having given thirty (30) days’ written notice to the City. Such notice of cancellation shall be given to the Director.
+
+(Ord. No. 40-963 (part); Ord. No. 50-439, § 19, 4-25-17)
