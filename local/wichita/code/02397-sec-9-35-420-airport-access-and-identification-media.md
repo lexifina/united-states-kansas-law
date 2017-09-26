@@ -1,0 +1,31 @@
+# Sec. 9.35.420. Airport Access and Identification Media.
+
+(a) Those persons authorized to enter the Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas at Wichita Dwight D. Eisenhower National Airport in accordance with the provisions of this Section shall at all times possess an official access and identification media (ID media) issued and approved by the Airport Authority. ID media shall be worn and displayed conspicuously on the outer garment of the person, in plain view above the waist, unless otherwise authorized by the Airport Authority.
+
+(b) In the event ID media issued by the Airport Authority is damaged, lost or stolen, the company which employs or sponsors the person to which such identification was issued shall comply with procedures established by the Airport Authority and give immediate notice of such occurrence to the Airport Police and Fire Division. A replacement ID media shall not be reissued until such notice is received by the Airport Police and Fire Division and either the employee or the employer has paid to the Airport Authority the established fee for the issuance of replacement Airport ID media.
+
+(c) All persons issued ID media by the Airport Authority, or the company employing or sponsoring such persons, shall pay to the Airport Authority the established fee for the issuance of original, renewal or replacement Airport security ID media. The company employing or sponsoring persons holding ID media shall be responsible for the immediate return of the ID media of any employees or sponsored persons who have separated or transferred from their employment at the Airport, or whose ID media has been demanded by the Airport Authority, and for paying to the Airport Authority the established fee for the failure to return the ID media of the employees or sponsored persons.
+AIRPORTS
+
+(d) No person issued ID media by the Airport Authority for the purpose of entering a Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas at Wichita Dwight D. Eisenhower National Airport or any other Airport shall loan or transfer such ID media to any other person or use ID media for personal purposes.
+
+(e) No person issued ID media by the Airport Authority shall utilize such ID media for the purpose of allowing access for any other person to a Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas if such other person has been issued ID media. This does not preclude or prevent the security Escort of persons not issued ID media and not having unescorted access authority.
+
+(f) No person shall enter a Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas at Wichita Dwight D. Eisenhower National Airport or any other Airport without possessing the appropriate color zone identification badge authorization for such access, unless otherwise specifically approved by the Airport Authority.
+
+(g) No person shall enter a Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas at Wichita Dwight D. Eisenhower National Airport or any other Airport using ID media issued to any other person. In the event a person is discovered wearing the access and identification media of another person, unless such other person has previously reported that his or her access and identification media has been lost or stolen, both persons shall be considered to have violated the provisions of this Section.
+
+(h) It shall be the responsibility of all persons working in a Secured Area, AOA, SIDA, Sterile Area or other Restricted Areas at Wichita Dwight D. Eisenhower National Airport to ensure that all other persons approached within fifty (50) feet are properly displaying an appropriate Airport access and identification media at all times, in accordance with this Section. The failure of an authorized ID media holder to issue proper and appropriate security challenge to persons in a Secured Area, AOA, SIDA, Sterile Area or other Restricted Area who are not visibly displaying ID media shall be deemed in violation of this Section. A proper and appropriate security challenge shall be issued as defined in this Chapter. Persons found to be without current, correct and appropriate ID media or in an unauthorized area shall be immediately escorted from the area into a non-secured public area, and kept under visual observation until clear of the Secured Area, AOA, SIDA or Sterile Area and the challenging party shall immediately notify Airport Police and Fire. When a verbal challenge is not made due to fear or concern for personal safety, the location, name (if known), employer (if known) and physical description of the person must be immediately communicated to the Airport Police and Fire Division.
+
+(i) Airport access and identification media issued by the Authority shall at all times remain the property of the Airport Authority. The Airport Authority shall have the right to confiscate the ID media of any person who violates the provisions of this Section, and to demand the return of the ID media of all persons employed or sponsored by a company violating this Section or whose lease, permit or license agreement with the Airport Authority allowing use of the Airport has expired, been cancelled or terminated. The Authority shall have the right to demand the return of and confiscate Airport Authority issued access and identification media for any violation by any person of Transportation Security Regulations, Security Directives, or the TSA approved Airport Security Plan.
+
+(j) The following shall be exempt from the requirements of this Section:
+
+(1) FAA Safety Inspectors authorized to carry and exercise the authority of FAA Form 110A credentials while conducting and discharging their official duties; or
+
+(2) Transient pilots, flight crews, and cabin crews while moving in the immediate vicinity of the aircraft for which they are operating, and between the points of the aircraft and flight crew operations, flight office, airline operations office, fixed-base operation or equivalent and points immediately in-between; or
+
+(3) Aircraft passengers while moving in the immediate vicinity of the aircraft, and between the aircraft and the terminal
+boarding/de-boarding points, fixed-base operation or equivalent and points immediately in-between.
+
+(Ord. No. 49-273, § 42, 5-22-2012; Ord. No. 50-591, § 8, 9-26-17)
