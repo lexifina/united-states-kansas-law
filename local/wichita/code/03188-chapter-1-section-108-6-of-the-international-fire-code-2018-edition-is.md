@@ -1,0 +1,11 @@
+# Chapter 1, Section 108.6 of the International Fire Code, 2018 Edition, is amended to read as follows:
+
+**108.6 Overcrowding.** No person shall permit overcrowding or admittance of any person beyond the approved capacity, as set forth in the International Building Code, of a building or a portion thereof. In determining whether the capacity of a building or any portion thereof has been exceeded, all persons within or upon the premises in question shall be considered, including patrons, guests, employees, entertainers and management personnel.
+
+Upon finding any overcrowding conditions or obstructions in aisles, passageways or other means of egress, or any condition which constitutes a life safety hazard, the Fire Chief, the Chief’s authorized agent, or any law enforcement officer shall be authorized to take such action as is necessary to ensure the safety of persons in and around the building or portion thereof, including causing the event or ongoing operation of business to be stopped until such condition or obstruction is corrected, or, upon approval of the Fire Chief, any Deputy Fire Chief or Fire Marshal, who may cause the premises to be locked until such condition is corrected.
+
+In the event any building or portion thereof is ordered locked by the Fire Chief or the Chief’s designee as provided herein, the owner or occupant of such building or portion thereof may appeal the order to the City Council within ten (10) calendar days from the date of the order. The appeal must be in writing and filed with the City Clerk and shall be heard promptly. Such an appeal shall stay the order locking the premises. In the event the order is upheld by the City Council, the owner or occupant of such building or portion thereof may appeal to the district court as provided by state law; however, such appeal shall not stay the order locking the premises.
+
+Any person violating the provisions of this section shall be guilty of a misdemeanor and in addition to the penalties provided herein, the court may, upon conviction, order the building or portion thereof in which the overcrowded conditions existed to be locked for a period not to exceed thirty (30) calendar days.
+
+(Ord. No. 51-552, § 10, 5-11-21)
