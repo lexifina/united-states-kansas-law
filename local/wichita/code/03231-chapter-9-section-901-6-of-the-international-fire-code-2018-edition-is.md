@@ -1,0 +1,5 @@
+# Chapter 9, Section 901.6 of the International Fire Code, 2018 Edition, is amended to read as follows:
+
+**901.6 Inspection, testing and maintenance.** Fire detection and alarm systems, emergency alarm systems, gas detection systems, fire-extinguishing systems, mechanical smoke exhaust systems and smoke and heat vents shall be maintained in an operative condition at all times, and shall be replaced or repaired where defective. Non-required fire protection systems and equipment shall be inspected, tested and maintained or removed. Installation and alterations to fire detection, alarm and extinguishing systems shall be done in accordance with applicable standards and shall be performed by a person with NICET II, IMSA or other approved equivalent certification. An approved Wichita Licensed Fire Protection Contractor shall have a qualified person with a minimum NICET III or IV certification in water-based fire protection systems layout or other equivalent qualifications.
+
+(Ord. No. 51-552, § 31, 5-11-21)
