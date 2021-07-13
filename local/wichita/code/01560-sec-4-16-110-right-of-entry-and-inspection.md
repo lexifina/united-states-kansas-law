@@ -1,0 +1,5 @@
+# Sec. 4.16.110. Right of entry and inspection.
+
+The right of immediate entry to and inspection of any premises where alcoholic liquor or cereal malt beverage is sold by a licensee or holder of a temporary permit, or any premises subject to the control of any licensee or temporary permit holder, by any duly authorized officer or agent of the city, or by any law enforcement officer, shall be a condition on which any every license or temporary permit is issued and the application for and acceptance of any license or temporary permit shall conclusively be deemed to be the consent of the applicant and licensee permit holder to such immediate entry and inspection. Such consent shall not be revocable during the term of the license or temporary permit. Such right of immediate inspection shall be at any time when the premises are occupied and is not limited to hours when the club or drinking establishment is open for business. Refusal of such entry shall be grounds for revocation of the license or temporary permit.
+
+(Ord. No. 41-476 § 1; Ord. No. 51-588, § 20, 7-13-21)
