@@ -1,0 +1,599 @@
+# Index to Administrative Regulations
+
+Volume 41 - Issue 4 - January 27, 2022
+
+Index to Administrative Regulations
+
+This index lists in numerical order the new, amended, and revoked administrative regulations and the volume and page number of the Kansas Register issue in which more information can be found. Temporary regulations are designated with a (T) in the Action column. This cumulative index supplements the 2009 Volumes of the Kansas Administrative Regulations and the 2021 Supplement of the Kansas Administrative Regulations . Regulations can also be found at http://www.sos.ks.gov/pubs/pubs_kar.aspx .
+
+AGENCY 1: SECRETARY OF ADMINISTRATION
+
+Reg. No. | Action | Register
+
+1-18-1a | Amended | V. 40, p. 1490
+
+1-18-2 | Revoked | V. 40, p. 1490
+
+AGENCY 4: DEPARTMENT OF AGRICULTURE
+
+Reg. No. | Action | Register
+
+4-8-13 | Amended | V. 40, p. 320
+
+4-8-14a | Amended | V. 40, p. 320
+
+4-8-27 | Amended | V. 40, p. 320
+
+4-8-28 | Amended | V. 40, p. 320
+
+4-8-29 | Amended | V. 40, p. 320
+
+4-8-30 | Amended | V. 40, p. 320
+
+4-8-31 | Amended | V. 40, p. 320
+
+4-8-32 | Amended | V. 40, p. 320
+
+4-8-33 | Amended | V. 40, p. 320
+
+4-8-34 | Amended | V. 40, p. 321
+
+4-8-35 | Amended | V. 40, p. 321
+
+4-8-36 | Amended | V. 40, p. 321
+
+4-8-37 | Amended | V. 40, p. 321
+
+4-8-38 | Amended | V. 40, p. 321
+
+4-8-39 | Revoked | V. 40, p. 321
+
+4-8-40 | Amended | V. 40, p. 321
+
+4-8-41 | Revoked | V. 40, p. 321
+
+4-8-42 | Revoked | V. 40, p. 321
+
+4-8-43 | Revoked | V. 40, p. 321
+
+4-8-44 | New | V. 40, p. 321
+
+4-8-45 | New | V. 40, p. 322
+
+4-8-46 | New | V. 40, p. 322
+
+4-8-47 | New | V. 40, p. 322
+
+4-8-48 | New | V. 40, p. 322
+
+4-34-1 | Amended | V. 40, p. 191
+
+4-34-24 | Amended (T) | V. 40, p. 1322
+
+4-34-24 | Amended | V. 40, p. 1663
+
+4-34-25 | Amended (T) | V. 40, p. 1323
+
+4-34-25 | Amended | V. 40, p. 1664
+
+4-34-29 | Amended (T) | V. 40, p. 1324
+
+4-34-29 | Amended | V. 40, p. 1665
+
+AGENCY 5: DEPARTEMNT OF AGRICULTURE - DIVISION OF WATER RESOURCES
+
+Reg. No. | Action | Register
+
+5-19-1 | New | V. 40, p. 1680
+
+5-19-2 | New | V. 40, p. 1681
+
+5-19-3 | New | V. 40, p. 1681
+
+5-19-4 | New | V. 40, p. 1682
+
+5-19-5 | New | V. 40, p. 1682
+
+AGENCY 7: SECRETARY OF STATE
+
+Reg. No. | Action | Register
+
+7-48-1 | New | V. 40, p. 263
+
+AGENCY 11: DEPARTMENT OF AGRICULTURE - DIVISION OF CONSERVATION
+
+Reg. No. | Action | Register
+
+11-9-5 | Amended | V. 40, p. 427
+
+AGENCY 21: HUMAN RIGHTS COMMISSION
+
+Reg. No. | Action | Register
+
+21-40-10 | Revoked | V. 40, p. 265
+
+21-41-1 | Revoked | V. 40, p. 265
+
+21-41-2 | Amended | V. 40, p. 265
+
+21-41-3 | Amended | V. 40, p. 265
+
+21-41-4 | Revoked | V. 40, p. 265
+
+21-41-6 | Amended | V. 40, p. 265
+
+21-41-8 | Amended | V. 40, p. 265
+
+21-41-10 | Amended | V. 40, p. 265
+
+21-41-11 | Revoked | V. 40, p. 265
+
+AGENCY 22: STATE FIRE MARSHAL
+
+Reg. No. | Action | Register
+
+22-26-1 | New (T) | V. 40, p. 1034
+
+22-26-1 | New | V. 40, p. 1444
+
+22-26-2 | New (T) | V. 40, p. 1035
+
+22-26-2 | New | V. 40, p. 1445
+
+22-26-3 | New (T) | V. 40, p. 1035
+
+22-26-3 | New | V. 40, p. 1445
+
+22-26-4 | New (T) | V. 40, p. 1036
+
+22-26-5 | New (T) | V. 40, p. 1037
+
+22-26-5 | New | V. 40, p. 1446
+
+22-26-6 | New (T) | V. 40, p. 1037
+
+22-26-6 | New | V. 40, p. 1446
+
+22-26-7 | New (T) | V. 40, p. 1037
+
+22-26-8 | New (T) | V. 40, p. 1037
+
+22-26-8 | New | V. 40, p. 1447
+
+22-26-9 | New (T) | V. 40, p. 1038
+
+22-26-9 | New | V. 40, p. 1447
+
+22-26-10 | New (T) | V. 40, p. 1038
+
+22-26-10 | New | V. 40, p. 1447
+
+22-26-11 | New (T) | V. 40, p. 1038
+
+22-26-11 | New | V. 40, p. 1447
+
+22-26-12 | New (T) | V. 40, p. 1039
+
+22-26-12 | New | V. 40, p. 1448
+
+22-26-13 | New (T) | V. 40, p. 1039
+
+22-26-13 | New | V. 40, p. 1448
+
+22-26-14 | New (T) | V. 40, p. 1039
+
+22-26-14 | New | V. 40, p. 1448
+
+22-26-15 | New (T) | V. 40, p. 1040
+
+22-26-16 | New (T) | V. 40, p. 1040
+
+22-26-16 | New | V. 40, p. 1449
+
+AGENCY 28: DEPARTMENT OF HEALTH AND ENVIRONMENT
+
+Reg. No. | Action | Register
+
+28-1-40 | Amended | V. 40, p. 1797
+
+28-1-41 | Amended | V. 40, p. 1797
+
+28-1-42 | Amended | V. 40, p. 1797
+
+28-1-43 | Amended | V. 40, p. 1797
+
+28-1-44 | Amended | V. 40, p. 1798
+
+28-18-1 | Amended | V. 40, p. 1547
+
+28-18-4 | Amended | V. 40, p. 1186
+
+28-18-14 | Amended | V. 40, p. 1550
+
+28-18-16 | Amended | V. 40, p. 1551
+
+28-18-17 | Amended | V. 40, p. 1551
+
+28-18a-4 | Amended | V. 40, p. 1187
+
+28-18a-24 | Amended | V. 40, p. 1552
+
+28-65-1 | New | V. 40, p. 318
+
+28-65-2 | New | V. 40, p. 318
+
+28-65-3 | New | V. 40, p. 318
+
+28-65-4 | New | V. 40, p. 319
+
+AGENCY 40: INSURANCE DEPARTMENT
+
+Reg. No. | Action | Register
+
+40-1-28 | Amended | V. 40, p. 191
+
+40-1-52 | New | V. 40, p. 191
+
+AGENCY 60: BOARD OF NURSING
+
+Reg. No. | Action | Register
+
+60-1-102 | Amended | V. 40, p. 1707
+
+60-1-104 | Amended | V. 40, p. 1708
+
+60-2-101 | Amended | V. 40, p. 1709
+
+60-2-102 | Amended | V. 40, p. 1710
+
+60-2-103 | Amended | V. 40, p. 1711
+
+60-2-104 | Amended | V. 40, p. 1712
+
+60-2-105 | Amended | V. 40, p. 1713
+
+60-2-106 | Amended | V. 40, p. 1713
+
+60-2-107 | Amended | V. 40, p. 1713
+
+60-2-108 | Amended | V. 40, p. 1714
+
+AGENCY 61: BOARD OF BARBERING
+
+Reg. No. | Action | Register
+
+61-4-3 | Amended | V. 40, p. 161
+
+AGENCY 66: BOARD OF TECHNICAL PROFESSIONS
+
+Reg. No. | Action | Register
+
+66-7-1 | Amended | V. 41, p. 40
+
+66-12-1 | Amended | V. 40, p. 670
+
+AGENCY 69: BOARD OF COSMETOLOGY
+
+Reg. No. | Action | Register
+
+69-1-4 | Amended | V. 40, p. 1522
+
+69-6-2 | Amended | V. 40, p. 1522
+
+69-15-31 | Amended | V. 40, p. 1522
+
+AGENCY 82: STATE CORPORATION COMMISSION
+
+Reg. No. | Action | Register
+
+82-4-30a | Amended (T) | V. 39, p. 1383
+
+82-4-30a | Amended | V. 40, p. 160
+
+82-11-2 | Amended | V. 40, p. 1636
+
+82-11-3 | Amended | V. 40, p. 1636
+
+82-11-4 | Amended | V. 40, p. 1638
+
+82-11-6 | Amended | V. 40, p. 1643
+
+82-11-7 | Amended | V. 40, p. 1645
+
+82-11-10 | Amended | V. 40, p. 1645
+
+AGENCY 86: REAL ESTATE COMMISSION
+
+Reg. No. | Action | Register
+
+86-3-10 | Amended | V. 40, p. 497
+
+86-3-18 | Amended | V. 40, p. 497
+
+86-3-21 | Revoked | V. 40, p. 498
+
+86-3-22 | Amended | V. 40, p. 498
+
+AGENCY 88: BOARD OF REGENTS
+
+Reg. No. | Action | Register
+
+88-29-12 | Revoked | V. 41, p. 83
+
+88-29-13 | Revoked | V. 41, p. 83
+
+88-29-14 | Revoked | V. 41, p. 83
+
+88-29-15 | Revoked | V. 41, p. 83
+
+88-29-16 | Revoked | V. 41, p. 83
+
+88-29-17 | Revoked | V. 41, p. 83
+
+88-29a-1 | Revoked | V. 41, p. 83
+
+88-29a-5 | Revoked | V. 41, p. 83
+
+88-29a-6 | Revoked | V. 41, p. 83
+
+88-29a-7 | Revoked | V. 41, p. 83
+
+88-29a-7a | Amended | V. 41, p. 83
+
+88-29a-8 | Revoked | V. 41, p. 84
+
+88-29a-8c | Revoked | V. 41, p. 84
+
+88-29a-9 | Revoked | V. 41, p. 84
+
+88-29a-10 | Revoked | V. 41, p. 84
+
+88-29a-11 | Revoked | V. 41, p. 84
+
+88-29a-18 | Revoked | V. 41, p. 84
+
+88-29a-19 | Revoked | V. 41, p. 84
+
+88-29b-1 | Revoked | V. 41, p. 84
+
+88-29b-3 | Amended | V. 41, p. 84
+
+88-29b-4 | Amended | V. 41, p. 84
+
+88-29b-5 | Revoked | V. 41, p. 85
+
+88-29b-6 | Revoked | V. 41, p. 85
+
+88-29b-7 | Revoked | V. 41, p. 85
+
+88-29b-7a | Amended | V. 41, p. 85
+
+88-29b-8 | Revoked | V. 41, p. 85
+
+88-29b-8c | Revoked | V. 41, p. 85
+
+88-29b-9 | Revoked | V. 41, p. 85
+
+88-29b-10 | Revoked | V. 41, p. 85
+
+88-29c-1 | Amended | V. 41, p. 85
+
+88-29c-5 | Amended | V. 41, p. 86
+
+88-29c-6 | Amended | V. 41, p. 87
+
+88-29c-7 | Amended | V. 41, p. 87
+
+88-29c-8 | Amended | V. 41, p. 87
+
+88-29c-8c | Amended | V. 41, p. 88
+
+88-29c-9 | Amended | V. 41, p. 88
+
+88-29d-1 | Amended | V. 41, p. 89
+
+88-29d-5 | Amended | V. 41, p. 90
+
+88-29d-6 | Amended | V. 41, p. 91
+
+88-29d-7 | Amended | V. 41, p. 91
+
+88-29d-8 | Amended | V. 41, p. 92
+
+88-29d-8c | Amended | V. 41, p. 92
+
+88-29d-9 | Amended | V. 41, p. 92
+
+88-29d-10 | Amended | V. 41, p. 93
+
+AGENCY 91: DEPARTMENT OF EDUCATION
+
+Reg. No. | Action | Register
+
+91-31-31 | Amended | V. 40, p. 1399
+
+91-31-32 | Amended | V. 40, p. 1401
+
+91-31-33 | Amended | V. 40, p. 1401
+
+91-31-34 | Amended | V. 40, p. 1401
+
+91-31-35 | Amended | V. 40, p. 1402
+
+91-31-36 | Amended | V. 40, p. 1402
+
+91-31-37 | Amended | V. 40, p. 1403
+
+91-31-38 | Amended | V. 40, p. 1403
+
+91-31-39 | Revoked | V. 40, p. 1403
+
+91-31-40 | Amended | V. 40, p. 1403
+
+91-31-41 | Amended | V. 40, p. 1404
+
+91-31-42 | Amended | V. 40, p. 1404
+
+91-31-43 | New | V. 40, p. 1404
+
+AGENCY 92: DEPARTMENT OF REVENUE
+
+Reg. No. | Action | Register
+
+92-19-47 | Revoked | V. 40, p. 290
+
+92-19-67 | Revoked | V. 40, p. 290
+
+92-51-34a | Amended | V. 40, p. 1225
+
+AGENCY 100: BOARD OF HEALING ARTS
+
+Reg. No. | Action | Register
+
+100-6-2 | Amended | V. 40, p. 571
+
+100-6-2a | New | V. 40, p. 290
+
+100-6-7 | New (T) | V. 40, p. 1321
+
+100-6-7 | New | V. 40, p. 1490
+
+100-8-3 | New | V. 40, p. 572
+
+100-15-4 | Amended | V. 40, p. 572
+
+100-15-5 | Amended | V. 40, p. 573
+
+100-28a-5 | Amended | V. 40, p. 1096
+
+100-28a-16 | Amended | V. 40, p. 1097
+
+AGENCY 108: STATE EMPLOYEES HEALTH CARE COMMISSION
+
+Reg. No. | Action | Register
+
+108-1-1 | Amended | V. 40, p. 1714
+
+108-1-3 | Amended | V. 40, p. 1716
+
+108-1-4 | Amended | V. 40, p. 1718
+
+AGENCY 109: BOARD OF EMERGENCY MEDICAL SERVICES
+
+Reg. No. | Action | Register
+
+109-1-1 | Amended | V. 40, p. 1721
+
+109-2-1 | Amended | V. 40, p. 1723
+
+109-3-1 | Revoked | V. 40, p. 1723
+
+109-3-3 | Amended | V. 40, p. 1522
+
+109-3-5 | Amended | V. 40, p. 1524
+
+109-5-1 | Amended | V. 40, p. 1723
+
+109-5-3 | Amended | V. 40, p. 1724
+
+109-5-6 | Amended | V. 40, p. 1724
+
+109-6-2 | Amended | V. 40, p. 1724
+
+109-6-4 | New | V. 40, p. 1724
+
+109-7-1 | Amended | V. 40, p. 1725
+
+109-10-3 | Revoked | V. 40, p. 1725
+
+109-10-6 | Revoked | V. 40, p. 1725
+
+109-10-7 | Revoked | V. 40, p. 1725
+
+109-11-1a | Amended | V. 40, p.1725
+
+109-11-3a | Amended | V. 40, p.1726
+
+109-11-4a | Amended | V. 40, p.1726
+
+109-11-6a | Amended | V. 40, p.1726
+
+109-11-7 | Amended | V. 40, p.1727
+
+109-11-8 | Amended | V. 40, p.1727
+
+109-11-9 | Revoked | V. 40, p.1727
+
+109-15-1 | Amended | V. 40, p.1727
+
+109-15-2 | Amended | V. 40, p.1728
+
+109-15-3 | New | V. 40, p.1728
+
+109-17-1 | New | V. 40, p.1729
+
+109-17-2 | New | V. 40, p.1730
+
+109-17-3 | New | V. 40, p.1730
+
+109-17-4 | New | V. 40, p.1731
+
+AGENCY 111: KANSAS LOTTERY
+
+A complete index listing all regulations filed by the Kansas Lottery from 1988 through 2000 can be found in the Vol. 19, No. 52, December 28, 2000 Kansas Register. A list of regulations filed from 2001 through 2003 can be found in the Vol. 22, No. 52, December 25, 2003 Kansas Register. A list of regulations filed from 2004 through 2005 can be found in the Vol. 24, No. 52, December 29, 2005 Kansas Register. A list of regulations filed from 2006 through 2007 can be found in the Vol. 26, No. 52, December 27, 2007 Kansas Register. A list of regulations filed from 2008 through November 2009 can be found in the Vol. 28, No. 53, December 31, 2009 Kansas Register. A list of regulations filed from December 1, 2009, through December 21, 2011, can be found in the Vol. 30, No. 52, December 29, 2011 Kansas Register. A list of regulations filed from December 22, 2011, through November 6, 2013, can be found in the Vol. 32, No. 52, December 26, 2013 Kansas Register. A list of regulations filed from November 7, 2013, through December 31, 2015, can be found in the Vol. 34, No. 53, December 31, 2015 Kansas Register. A list of regulations filed from 2016 through 2017, can be found in the Vol. 36, No. 52, December 28, 2017 Kansas Register. A list of regulations filed from 2018 through 2019, can be found in the Vol. 38, No. 52, December 26, 2019 Kansas Register. A list of regulations filed from 2020 through 2021, can be found in the Vol. 40, No. 52, December 30, 2021 Kansas Register.
+
+Reg. No. | Action | Register
+
+AGENCY 115: DEPARTMENT OF WILDLIFE, PARKS AND TOURISM
+
+Reg. No. | Action | Register
+
+115-1-1 | Amended | V. 40, p. 498
+
+115-3-1 | Amended | V. 40, p. 1131
+
+115-3-2 | Amended | V. 40, p. 721
+
+115-4-4 | Amended | V. 40, p. 1132
+
+115-4-4a | Amended | V. 40, p. 1683
+
+115-4-6 | Amended | V. 40, p. 500
+
+115-8-1 | Amended | V. 40, p. 1133
+
+115-9-6 | Amended | V. 40, p. 721
+
+115-17-2 | Amended | V. 40, p. 1683
+
+115-18-13 | Revoked | V. 40, p. 721
+
+115-30-3 | Amended | V. 40, p. 1684
+
+AGENCY 117: REAL ESTATE APPRAISAL BOARD
+
+Reg. No. | Action | Register
+
+117-8-3 | Amended | V. 40, p. 920
+
+AGENCY 132: 911 COORDINATING COUNCIL
+
+Reg. No. | Action | Register
+
+132-1-1 | Revoked | V. 40, p. 1422
+
+132-1-2 | New | V. 40, p. 1422
+
+132-2-1 | Amended | V. 40, p. 1422
+
+132-3-1 | Amended | V. 40, p. 1422
+
+132-4-1 | Amended | V. 40, p. 1422
+
+132-4-2 | New | V. 40, p. 1423
+
+132-4-3 | New | V. 40, p. 1423
+
+132-5-1 | New | V. 40, p. 1423
+
+132-6-1 | New | V. 40, p. 1423
