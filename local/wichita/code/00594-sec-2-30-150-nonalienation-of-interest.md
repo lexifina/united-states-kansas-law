@@ -1,0 +1,5 @@
+# Sec. 2.30.150. Nonalienation of interest.
+
+Except for plan loans approved pursuant to the Loan Policy maintained by the administrator, no right or benefit of any participant or of such participant's beneficiary under this plan shall be subject to anticipation, alienation, assignment, sale, pledge, encumbrance or charge, and any attempt to otherwise anticipate, alienate, assign, sell, pledge, encumber or charge the same shall have no force or effect. If any participant or beneficiary shall violate the terms of this section, or shall become bankrupt, then such participant's or beneficiary's rights and benefits hereunder shall, in the sole and absolute discretion of administrator, cease and terminate, and in such event administrator shall hold or apply an amount equal to the then-value of such rights and benefits, or any part thereof, for the benefit of participant or such participant's beneficiary(ies), spouse, children or other dependents, or any of them, in such manner and in such amounts as city shall direct.
+
+(Ord. No. 43-665 § 31; Ord. No. 49-017, § 1, 6-7-11; Ord. No. 51-875, § 1, 6-21-22)
