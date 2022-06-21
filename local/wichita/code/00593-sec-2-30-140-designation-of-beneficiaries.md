@@ -1,0 +1,5 @@
+# Sec. 2.30.140. Designation of beneficiaries.
+
+Each participant, by filing notice in writing with administrator or any designated recordkeeper, shall have the right to designate such beneficiary or beneficiaries who, if alive, shall receive any unpaid benefits hereunder in the event of a participant's death. Any such designation or designations may be revoked or changed from time to time by notice in writing filed by participant with administrator or designated recordkeeper. In the absence of any such designation, or the revocation of all prior designations without a new designation, or if any designated beneficiary or beneficiaries shall predecease participant, any such unpaid benefits at the death of participant shall be paid to participant's surviving spouse, or if none, to participant's estate. Such notice of beneficiary designation
+
+shall be in such form and contain such terms as administrator, in coordination with any designated recordkeeper, shall from time to time prescribe. (Ord. No. 43-665 § 29; Ord. No. 51-875, § 1, 6-21-22)
