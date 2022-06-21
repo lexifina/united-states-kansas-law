@@ -1,0 +1,5 @@
+# Sec. 2.30.090. Quarterly statement of accounts and fees.
+
+As of the last day of each calendar quarter, this plan shall be in effect, and as of the day of termination of participant's employment, administrator, in coordination with any designated recordkeeper, shall cause to be prepared a statement of each participant's account showing the total amount deferred on the valuation date after deducting reasonable expenses therefrom. Reasonable expenses shall include, but not necessarily be limited to, accounting, legal, commissions, consulting and management fees. The only cost to be borne by the employer is that of payroll deduction. However, members of the management board are to receive no salary. The employer shall not be responsible for any loss due to the investment or failure of investment of funds and assets in the deferred compensation account, nor shall employer be required to replace any loss whatsoever which may result from the investment.
+
+(Ord. No. 43-665 § 17; Ord. No. 51-875, § 1, 6-21-22)
