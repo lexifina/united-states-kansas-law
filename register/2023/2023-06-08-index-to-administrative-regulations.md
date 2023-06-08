@@ -1,0 +1,291 @@
+# Index to Administrative Regulations
+
+Volume 42 - Issue 23 - June 8, 2023
+
+Index to Administrative Regulations
+
+This index lists in numerical order the new, amended, and revoked administrative regulations with a future effective date and the Kansas Register issue in which the regulation can be found. A complete listing and the complete text of all currently effective regulations required to be published in the Kansas Administrative Regulations can be found at http://www.sos.ks.gov/pubs/pubs_kar.aspx .
+
+AGENCY 91: DEPARTMENT OF EDUCATION
+
+Reg. No. | Action | Register
+
+91-42-1 | Amended | Vol. 42, Issue 21
+
+91-42-2 | Amended | Vol. 42, Issue 21
+
+AGENCY 111: KANSAS LOTTERY
+
+A complete index listing all regulations filed by the Kansas Lottery from 1988 through 2000 can be found in the Vol. 19, No. 52, December 28, 2000 Kansas Register. A list of regulations filed from 2001 through 2003 can be found in the Vol. 22, No. 52, December 25, 2003 Kansas Register. A list of regulations filed from 2004 through 2005 can be found in the Vol. 24, No. 52, December 29, 2005 Kansas Register. A list of regulations filed from 2006 through 2007 can be found in the Vol. 26, No. 52, December 27, 2007 Kansas Register. A list of regulations filed from 2008 through November 2009 can be found in the Vol. 28, No. 53, December 31, 2009 Kansas Register. A list of regulations filed from December 1, 2009, through December 21, 2011, can be found in the Vol. 30, No. 52, December 29, 2011 Kansas Register. A list of regulations filed from December 22, 2011, through November 6, 2013, can be found in the Vol. 32, No. 52, December 26, 2013 Kansas Register. A list of regulations filed from November 7, 2013, through December 31, 2015, can be found in the Vol. 34, No. 53, December 31, 2015 Kansas Register. A list of regulations filed from 2016 through 2017, can be found in the Vol. 36, No. 52, December 28, 2017 Kansas Register. A list of regulations filed from 2018 through 2019, can be found in the Vol. 38, No. 52, December 26, 2019 Kansas Register. A list of regulations filed from 2020 through 2021, can be found in the Vol. 40, No. 52, December 30, 2021 Kansas Register.
+
+Reg. No. | Action | Register
+
+111-2-329 | Amended | V. 41, Issue 40
+
+111-4-3547 | Amended | V. 41, Issue 33
+
+111-4-3681 | Amended | V. 41, Issue 6
+
+111-4-3695 | Amended | V. 41, Issue 6
+
+111-4-3696 | New | V. 41, Issue 6
+
+111-4-3697 | New | V. 41, Issue 6
+
+111-4-3698 | New | V. 41, Issue 6
+
+111-4-3699 | New | V. 41, Issue 6
+
+111-4-3700 | New | V. 41, Issue 6
+
+111-4-3701 | New | V. 41, Issue 6
+
+111-4-3702 | New | V. 41, Issue 6
+
+111-4-3703 | New | V. 41, Issue 9
+
+111-4-3704 | New | V. 41, Issue 9
+
+111-4-3705 | New | V. 41, Issue 9
+
+111-4-3706 | New | V. 41, Issue 9
+
+111-4-3707 | New | V. 41, Issue 9
+
+111-4-3708 | Amended | V. 41, Issue 19
+
+111-4-3709 | Amended | V. 41, Issue 19
+
+111-4-3710 | New | V. 41, Issue 19
+
+111-4-3711 | New | V. 41, Issue 19
+
+111-4-3712 | New | V. 41, Issue 19
+
+111-4-3713 | Amended | V. 41, Issue 29
+
+111-4-3714 | New | V. 41, Issue 19
+
+111-4-3715 | New | V. 41, Issue 24
+
+111-4-3716 | New | V. 41, Issue 24
+
+111-4-3717 | New | V. 41, Issue 24
+
+111-4-3718 | New | V. 41, Issue 29
+
+111-4-3719 | New | V. 41, Issue 29
+
+111-4-3720 | New | V. 41, Issue 29
+
+111-4-3721 | New | V. 41, Issue 29
+
+111-4-3722 | New | V. 41, Issue 29
+
+111-4-3723 | New | V. 41, Issue 33
+
+111-4-3724 | New | V. 41, Issue 33
+
+111-4-3725 | New | V. 41, Issue 33
+
+111-4-3726 | New | V. 41, Issue 33
+
+111-4-3727 | New | V. 41, Issue 40
+
+111-4-3728 | New | V. 41, Issue 44
+
+111-4-3729 | New | V. 41, Issue 44
+
+111-4-3730 | New | V. 41, Issue 51
+
+111-4-3731 | New | V. 41, Issue 51
+
+111-4-3732 | New | V. 41, Issue 51
+
+111-4-3733 | New | V. 41, Issue 51
+
+111-4-3734 | New | V. 41, Issue 51
+
+111-4-3735 | New | V. 41, Issue 51
+
+111-4-3736 | New | V. 41, Issue 51
+
+111-4-3737 | New | V. 41, Issue 51
+
+111-4-3738 | New | V. 41, Issue 51
+
+111-4-3739 | New | V. 41, Issue 51
+
+111-4-3740 | New | V. 42, Issue 7
+
+111-4-3741 | New | V. 42, Issue 15
+
+111-4-3742 | New | V. 42, Issue 15
+
+111-4-3743 | New | V. 42, Issue 18
+
+111-4-3744 | New | V. 42, Issue 22
+
+111-4-3745 | New | V. 42, Issue 22
+
+111-4-3746 | New | V. 42, Issue 22
+
+111-4-3747 | New | V. 42, Issue 22
+
+111-4-3748 | New | V. 42, Issue 22
+
+111-5-230 | Amended | V. 42, Issue 18
+
+111-5-248 | New | V. 41, Issue 12
+
+111-5-249 | New | V. 42, Issue 15
+
+111-9-229 | New | V. 41, Issue 12
+
+111-9-230 | New | V. 41, Issue 12
+
+111-9-231 | New | V. 41, Issue 51
+
+111-9-232 | New | V. 41, Issue 51
+
+111-15-1 | Amended | V. 41, Issue 33
+
+111-15-3 | Amended | V. 41, Issue 33
+
+111-18-3 | Amended | V. 41, Issue 29
+
+111-18-8 | Amended | V. 41, Issue 29
+
+111-19-2a | Amended | V. 41, Issue 12
+
+111-19-121 | New | V. 41, Issue 9
+
+111-19-122 | New | V. 41, Issue 9
+
+111-19-123 | New | V. 41, Issue 12
+
+111-19-124 | New | V. 41, Issue 24
+
+111-19-125 | New | V. 41, Issue 24
+
+111-19-126 | New | V. 41, Issue 29
+
+111-19-127 | New | V. 41, Issue 29
+
+111-19-128 | New | V. 41, Issue 29
+
+111-19-129 | New | V. 41, Issue 29
+
+111-19-130 | New | V. 41, Issue 29
+
+111-19-131 | New | V. 41, Issue 33
+
+111-19-132 | New | V. 41, Issue 33
+
+111-19-133 | New | V. 41, Issue 40
+
+111-19-134 | New | V. 41, Issue 44
+
+111-19-135 | New | V. 41, Issue 44
+
+111-19-136 | New | V. 41, Issue 44
+
+111-19-137 | Amended | V. 41, Issue 51
+
+111-19-138 | New | V. 41, Issue 51
+
+111-19-139 | New | V. 41, Issue 51
+
+111-19-140 | New | V. 41, Issue 51
+
+111-19-141 | New | V. 41, Issue 51
+
+111-19-142 | New | V. 42, Issue 21
+
+111-19-143 | New | V. 42, Issue 11
+
+111-19-144 | New | V. 42, Issue 11
+
+111-19-145 | New | V. 42, Issue 15
+
+111-19-146 | New | V. 42, Issue 15
+
+111-19-147 | New | V. 42, Issue 15
+
+111-19-148 | New | V. 42, Issue 15
+
+111-19-149 | New | V. 42, Issue 18
+
+111-19-150 | New | V. 42, Issue 18
+
+111-19-151 | New | V. 42, Issue 18
+
+111-19-152 | New | V. 42, Issue 18
+
+111-19-153 | New | V. 42, Issue 22
+
+111-19-154 | New | V. 42, Issue 22
+
+111-302-4 | Amended | V. 42, Issue 18
+
+111-501-6 | Amended | V. 41, Issue 24
+
+111-501-45a | New | V. 41, Issue 51
+
+111-501-122 | Amended | V. 41, Issue 29
+
+111-501-123 | Amended | V. 41, Issue 24
+
+111-501-124 | Amended | V. 41, Issue 24
+
+111-501-125 | Amended | V. 41, Issue 24
+
+111-501-126 | Amended | V. 41, Issue 24
+
+111-501-127 | Amended | V. 41, Issue 24
+
+111-501-148a | New | V. 41, Issue 51
+
+111-501-154 | Amended | V. 41, Issue 33
+
+111-501-155 | Amended | V. 41, Issue 33
+
+111-601-51 | New | V. 42, Issue 11
+
+111-601-52 | New | V. 42, Issue 11
+
+111-601-53 | New | V. 42, Issue 11
+
+111-601-54 | New | V. 42, Issue 11
+
+111-601-55 | New | V. 42, Issue 11
+
+111-701-1 | Amended | V. 41, Issue 35
+
+111-701-20 | Amended | V. 41, Issue 35
+
+111-701-30 | Amended | V. 41, Issue 35
+
+111-701-31 | Amended | V. 41, Issue 35
+
+111-701-32 | Amended | V. 41, Issue 35
+
+111-701-33 | Amended | V. 41, Issue 35
+
+111-701-34 | Amended | V. 41, Issue 35
+
+111-701-35 | Amended | V. 41, Issue 35
+
+111-701-36 | Amended | V. 41, Issue 35
+
+111-701-50 | Amended | V. 41, Issue 35
+
+111-701-60 | Amended | V. 41, Issue 35
+
+111-701-70 | Amended | V. 41, Issue 35
+
+AGENCY 129: DEPARTMENT OF HEALTH AND ENVIRONMENT - DIVISION OF HEALTH CARE FINANCE
+
+Reg. No. | Action | Register
+
+129-6-88 | Amended | Vol. 42, Issue 22
