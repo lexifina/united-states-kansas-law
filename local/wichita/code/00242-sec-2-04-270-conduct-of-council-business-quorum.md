@@ -1,0 +1,5 @@
+# Sec. 2.04.270. Conduct of council business—Quorum.
+
+A quorum shall consist of a majority of the members of the council who shall be authorized to transact ordinary and usual city business at any council meeting; provided, however, that four affirmative votes shall be required to approve matters of general policy, to revoke general policy matters previously approved, to remove officers of the council, to discharge or to employ the city manager, to adopt a vote of censure, to adopt ordinances, to adopt resolutions, to overrule previous decisions adopted by a vote of the majority (four) of the council, to overrule recommendations of the city manager, or to overrule recommendations of any advisory board or commission (except in actions in which a greater number is required by this Code or state statute). In those cases where a quorum is present but votes are passed, the majority of votes cast (exclusive of votes passed) shall prevail in those cases where sufficient prevailing votes are cast to qualify actions under the rules of procedure.
+
+(Ord. No. 47-858, § 34, 3-28-08; Ord. No. 52-362, § 3, 4-9-24)
