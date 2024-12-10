@@ -1,0 +1,5 @@
+# X. MISCELLANEOUS CHARGES
+
+Other charges and billing for special services, such as but not limited to administrative cost, account origination fees, collection cost, disconnect/reconnect fees, damages and/or vandalism to Utility infrastructure and appurtenances, etc., shall be determined by the director of public works & utilities and set forth in Section 16.04.055.
+
+(Ord. No. 46-423 § 1; Ord. No. 46-650, § 1, 8-16-04; Ord. No. 47-110, § 1, 8-22-06; Ord. No. 47-983, § 1, 8-12-08; Ord. No. 48-409, § 1, 8-18-09; Ord. No. 48-761, § 1, 6-22-10; Ord. No. 48-762, § 1, 6-22-10; Ord. No. 49-165, § 1, 12-13-11, eff. 1-1-12; Ord. No. 49-402, § 1, 12-4-12, eff. 1-1-13; Ord. No. 49-610, § 1, 11-26-13; Ord. No. 49-912, § 1, 12-16-14, eff. 1-1-15; Ord. No. 50-136, § 1, 12-15-15, eff. 1-1-16; Ord. No. 50-383, § 1, 12-13-16; Ord. No. 50-917, § 1, 1-15-19; Ord. No. 51-158, § 1, 12-10-19; Ord. No. 51-382, § 1, 12-8-20; Ord. No. 51-681, § 1, 12-14-21; Ord. No. 51-972, § 2, 11-22-22; Ord. No. 52-575, § 1, 12-10-24)
