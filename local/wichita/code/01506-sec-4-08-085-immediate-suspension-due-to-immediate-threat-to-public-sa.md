@@ -1,0 +1,16 @@
+# Sec. 4.08.085. Immediate suspension due to immediate threat to public safety.
+
+(A) The Chief of Police, or Acting Chief, may require a common consumption permit holder or common consumption participant permit holder to cease operations and disperse all patrons whenever conduct by disorderly patrons reaches a magnitude that presents an immediate threat to the public safety and well-being of the patrons and general public in the vicinity of the common consumption area. The common consumption area shall remain closed until the threat has passed.
+
+(B) The Chief of Police or Acting Chief may temporarily suspend a permit without five days’ written notice or make additional security requirements without five days’ written notice if it is determined that the permit holder has a lack of security sufficient to protect the public and the lack of security poses a substantial risk of harm to patrons or others. An emergency suspension without five days’ written notice shall only be
+used in cases where there has been a significant violent act or a credible threat of future violence. The suspension shall be effective immediately upon verbal notification by the Chief of Police or Acting Chief or designee to the licensee, permit holder, manager, agent or representative and shall be effective for up to ten days as needed to restore order or to ensure the safety of the public. In lieu of suspension, the Chief of Police or Acting Chief may require additional conditions of operation including, but not limited to, restricted hours, additional security personnel, wands, security cameras, bag checks, and restrictions on type of bags allowed in common consumption areas. The Chief, or designee, shall promptly complete a report outlining the basis for the decision to suspend the permit and recommendations to adequately remedy the deficiencies of the common consumption area’s security or safety plans. A copy of the report shall be provided to the City Manager on the first business day following the suspension or the placement of additional conditions. The Chief of Police or designee shall officially notify the permit holder in writing by depositing such notice in first class mail to the address listed on the permit the first business day after a suspension or imposition of additional conditions. The notice shall include the reason for the suspension or conditions, the length and dates of suspension, and rights of appeal.
+
+(C) If the Chief of Police or designee is unable to affect personal notification of an emergency suspension, notice will be posted upon the permit holder’s property and sent by first class mail to the primary contact or owner listed on the license.
+
+(D) The permit holder or a designee shall meet with the Chief of Police or designee within three calendar days of an emergency suspension.
+
+(E) It is unlawful for any person to fail to comply with any directive issued by the Chief of Police or designee under the authority of this section.
+
+(F) The provisions of this Chapter are in addition to any other violation enumerated within the ordinances of the Code of the City of Wichita. This Chapter in no way limits the penalties,
+
+actions or abatement procedures which may be taken by the City for a violation of any ordinance of the City or statute of the State of Kansas. (Ord. No. 52-797, § 3, 8-26-25)
