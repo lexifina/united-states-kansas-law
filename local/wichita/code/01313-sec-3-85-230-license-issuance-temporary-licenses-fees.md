@@ -1,0 +1,7 @@
+# Sec. 3.85.230. License—Issuance—Temporary licenses—Fees.
+
+(a) Upon approval by the city council of the application and form of surety bond or other type of assuring agreement, a license shall be issued to the owner or operator of the charter limousine service in the same manner and upon the same terms of this chapter; provided, however, nothing contained in this chapter shall prevent the city council of the city, upon due cause shown, from granting temporary licenses or special permits to operate charter limousines in the city for a limited period of time only at the recommendation of the designated supervisory agency, provided such temporary license or special permit may be revoked at any time by the council in its sole discretion.
+
+(b) Before the issuance of the license provided for in this chapter, the applicant therefor shall pay to the designated supervisory agency an annual license fee in the sum of two hundred dollars, which will become due annually on the month and day in which the original application was approved by the governing body. In the event the license is denied, one hundred dollars of the application fee shad be nonrefundable. Upon proof satisfactory to the designated supervisory agency that the operating license of the charter limousine service has been lost by the operator, a duplicated license shall be issued upon the payment of a fee of five dollars.
+
+(Ord. No. 41-639 § 2)
