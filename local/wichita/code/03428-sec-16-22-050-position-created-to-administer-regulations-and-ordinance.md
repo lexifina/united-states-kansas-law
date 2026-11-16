@@ -1,0 +1,5 @@
+# Sec. 16.22.050. Position created to administer regulations and ordinances.
+
+There is created the position of pretreatment administrator within the water and sewer department of the city, to administer the provisions of the industrial pretreatment program including all regulations and ordinances as contained herein. The position, under the supervision of the department’s superintendent of sewage treatment, shall have charge of the industrial wastewater discharge permit program, industrial user self-monitoring and reporting requirements, inspection and sampling program, and enforcement program as required to ensure compliance by industrial users with applicable laws, rules, regulations, resolutions and ordinances relative to industrial pretreatment. The position shall be responsible for all coordination between other departments of the city, county, state and federal governments, industries, and all other appropriate agencies and organizations.
+
+(Ord. No. 43-772 § 4 (part); Ord. No. 41-354 § 5)
