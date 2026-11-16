@@ -1,0 +1,3 @@
+# 2.1.1 90-Day Remedy Period.
+
+If the Agreement is breached by Wildflower, then Wildflower shall have no more than ninety (90) days from written notice of the breach to either remedy the breach or remove its equipment and restore the Facilities, as set forth in Section 3, below and in the Wichita-Sedgwick County Metropolitan Area Planning Department Wireless Ordinance. Wildflower shall pay to City a prorated Rent and Additional Rent (if any) for any period beyond the effective expiration or revocation date until Wildflower completes its obligation to remove its equipment and restore the locations.
