@@ -1,0 +1,3 @@
+# Exterior Inspections:
+
+The Wichita Fire Department, Metropolitan Area Planning Department and Metropolitan Area Building and Construction Department (Inspection Team) and any other code officers shall have the right to inspect the exterior premises each Short-Term Rental Unit, without prior notice, during the period of the License to determine compliance with this Ordinance and the Wichita-Sedgwick County Unified Building and Trade Code, Wichita-Sedgwick County Unified Zoning Code, International Fire Code, and Chapters 7, 8, 15, 18, 19, 20, 21, 22 and 28 of the Code of the City of Wichita and any amendments thereto.
