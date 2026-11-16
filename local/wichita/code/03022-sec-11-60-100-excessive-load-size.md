@@ -1,0 +1,5 @@
+# Sec. 11.60.100. Excessive load size.
+
+Whenever the load upon any vehicle extends to the rear four feet or more beyond the bed or body of such vehicle, there shall be displayed at the extreme rear end of the load at the times specified in Section 11.60.030 two red lamps visible from a distance of at least five hundred feet to the rear, two red reflectors visible at night from all distances within six hundred feet to one hundred feet to the rear when directly in front of lawful lower beams of headlamps and located so as to indicate maximum width, and on each side one red lamp visible from a distance of at least five hundred feet to the side and located so as to indicate maximum overhang. There shall be displayed at all other times on any vehicle having a load which extends beyond its sides or more than four feet beyond its rear, red flags not less than twelve inches square marking the extremities of such load at each point where a lamp would otherwise be required by this section.
+
+(Ord. No. 33-459 (part))
