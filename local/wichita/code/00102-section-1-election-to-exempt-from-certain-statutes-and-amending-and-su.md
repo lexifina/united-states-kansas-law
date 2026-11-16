@@ -1,0 +1,3 @@
+# SECTION 1. ELECTION TO EXEMPT FROM CERTAIN STATUTES AND AMENDING AND SUPPLEMENTING CERTAIN CHARTER ORDINANCES.
+
+The City of Wichita, Kansas (the "City") pursuant to Article 12, Section 5 of the Constitution of the State of Kansas, hereby elects to exempt itself from and make inapplicable to it the provisions of K.S.A. 12-1759, 12-1760, 12-1762, 12-1763 (1995 Supp.) and 12-1767, and to provide such substitute provisions as hereinafter set forth in this Charter Ordinance. Such statutes are applicable to the City, and are part of an enactment which is not uniformly applicable to all cities. In addition, the City hereby as set forth herein amends and supplements Charter Ordinances No. 107 and 149.
