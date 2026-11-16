@@ -1,0 +1,18 @@
+# Sec. 3.80.270. Ambulance drivers—Duty as to discharge of injured and ill persons—Speed limits to be observed.
+
+(a) It shall be the duty of the operator of an ambulance in an emergency case to discharge any injured, ill or deceased person at the hospital nearest the place where the injured, ill or deceased person is picked up unless otherwise directed by the injured or ill person, spouse, or legal guardian except for major burn or critically injured patient(s). The discharge of major burn patient(s) shall be made directly to the local burn treatment center in accordance with protocols established by the local medical society. The discharge of critically injured patient(s) will be to the trauma facility within the city possessing the highest level of trauma care capabilities as verified by the American College of Surgeons, nearest the place where the injured person is picked up and in accordance with protocols established by the local medical society. It is unlawful for a driver of an ambulance to operate said ambulance in excess of forty-five miles per hour unless the posted speed is in excess of forty-five miles per hour. It is unlawful for the driver of an ambulance to enter an intersection controlled by stop-and-go lights or by a stop sign at the speed in excess of ten miles per hour, unless the signal is green.
+
+(b) A facility shall be treated as if the facility has a trauma care capability at a level verified by the American College of Surgeons, as to discharge of critically injured patient(s) under subsection (a) of this section, if the following conditions have been met:
+
+(1) Application for site visit has been submitted to the American College of Surgeons for one of the levels of trauma care capability that is recognized as being verifiable by the American College of Surgeons.
+
+(2) The board of directors or other appropriate officials of such facility certifies to the Wichita/Sedgwick County board of health (board of health) that the facility is currently capable of and has in place and will continue to have in place at all material times a program that meets the clinical requirements of the American College of Surgeons for the requested level of verification contained in its application. Documentation that substantiates the certification shall be submitted to the board of health.
+
+(3) The facility agrees to and has entered into an appropriate agreement that indemnifies and holds the city, the board of county commissioners of the county and board of health harmless from any and all claims, demands, liabilities and costs that arise or allegedly arise from the treatment of critically injured trauma patient(s) that are discharged to the facility pursuant to provisions contained herein.
+
+(4) The board of health finds that the conditions contained herein have been met by the facility.
+
+(c) If the board of health finds that a facility has met the conditions then such facility shall be treated as if it has received a verification of the American College of Surgeons at the level sought in such application subject to subsection (d); provided, however, that such level shall not be deemed to exceed the highest level previously granted by the American College of Surgeons to any other facility within the city.
+(d) A facility shall be entitled to receive critically injured trauma patient(s) pursuant to board of health findings under subsection (b) of this section for a period of time not to exceed five months or the date that the American College of Surgeons make a final decision on the application whichever time comes first.
+
+(Ord. No. 40-443 § 1)
