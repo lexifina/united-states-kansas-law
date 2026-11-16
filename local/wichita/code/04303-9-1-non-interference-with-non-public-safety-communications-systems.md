@@ -1,0 +1,5 @@
+# 9.1 Non-Interference with Non-Public Safety Communications Systems.
+
+Verizon shall operate its Equipment in a manner that will not cause harmful interference which is measurable in accordance with the then-existing industry standards to any City non-public safety communications systems, or to the communications facilities of other licensees or lessees of City property located at or near the Equipment that were in operation prior to the installation of such Equipment, or that are in operation prior to any modifications Verizon may make to such Equipment. The City agrees that after Verizon has attached Equipment to a specific Municipal Structure, the City and/or any other tenants, licensees, or Municipal Structure users who currently have or in the future take possession of space on the same Municipal Structure will be permitted to install only such equipment that is of the type and frequency which will not cause harmful interference which is measurable in accordance with then-existing industry standards to the then-existing Equipment of Verizon.
+
+App. A-100.42
