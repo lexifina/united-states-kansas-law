@@ -1,0 +1,16 @@
+# Sec. 3.80.180. Examination of applicant—Issuance of license.
+
+(a) Upon the filing of an application for a license as an ambulance driver or EMT, the metropolitan transit authority shall cause the applicant to be examined as to his knowledge of the provisions of this chapter and of Title 11 of relating to the operation of ambulances and traffic as well as geography of the city, and if the applicant fails to show a reasonable knowledge of such matters, he shall be refused the license. If the applicant is found by the metropolitan transit authority to be a fit person to operate an ambulance within the city according to the above standards, it shall issue the applicant a driver’s license identification card under the provisions of this law.
+
+(b) (1) A person making application for an emergency medical technician basic’s license shall have successfully completed a basic training program for emergency medical technicians, which shall be equivalent to the emergency medical technicians course under the auspices of the University of Kansas Medical School, before such license will be issued.
+
+(2) A person applying for an emergency medical technician basic’s license need not be certified by examination by the National Register of EMT’s to have his application approved if less than one year has passed between the time his application is approved and the time he completed a basic training program for emergency medical technicians. In all other cases, he must be certified by examination by the National Register of Emergency Medical Technicians. A person whose license was issued before he was certified by the National Register of EMT shall have that license revoked one year from the date he completed the basic training program for emergency medical technicians unless he has before that time been certified by examination by the National Register of Emergency Medical Technicians.
+AMBULANCES
+
+(3) Renewal of the EMT basic license shall be year-to-year and shall be dependent upon satisfactory evidence of current certification with the National Registry of Emergency Medical Technicians.
+
+(c) (1) A person making application for an emergency medical technician advanced license shall, before being issued such license, be in possession of/or meet the qualifications to be eligible to be issued an emergency medical technician basic license, and shall have been certified by examination by the National Register of Emergency Medical Technicians, and further, shall have sufficient clinical instruction and experience to demonstrate proficiency to administer drugs or intravenous therapy, to telemeter physiological data, to perform cardiac defibrillation, and properly transport patients under the direction of a physician. The course to be taken to meet the requirements of clinical instruction necessary to be approved for an EMT advanced license must be approved by the Medical Society of Sedgwick County. Certification of this qualification must be given by a physician responsible for the training courses.
+
+(2) Renewal of the EMT advanced license shall be year-to-year, and shall be dependent upon satisfactory completion of refresher or continuing education courses of thirty-two hours yearly. This course shall be approved by the Medical Society of Sedgwick County.
+
+(Ord. No. 36-913 § 9)
