@@ -1,0 +1,7 @@
+# CHARTER ORDINANCES
+
+If medical examination or an investigation made by the Board discloses that the Member is engaged in or is able to engage in any gainful occupation resulting in earnings for services rendered in any capacity, payment of the Disability benefit shall be reduced to an amount which, when added to the Member’s income from such gainful occupation, does not exceed the rate of Salary currently being paid for the rank similar to that held by the Member at commencement of Disability.
+
+(c) Each Member in receipt of a Disability benefit shall submit to the Board at least once each year, an authenticated copy or duplicate original of the Member’s complete United States Income Tax Return, being a statement of income from gainful occupation for the preceding twelve (12) months. Any adjustment in benefit payments, as aforesaid, shall be based upon such statement of income.
+
+(d) Should any Member receiving a Disability benefit refuse to submit to a medical examination or supply the Board with required statements of income, as herein above provided, benefit payments by the Retirement System shall be discontinued until compliance with the provisions hereof. Should such refusal continue for one (1) year, all rights of the Member to any Disability benefit shall be revoked by the Board. Upon finding that a Member receiving a Disability benefit has deliberately falsified information contained in his or her statement of income, all rights of the Member in any Disability benefit shall be revoked by the Board.
