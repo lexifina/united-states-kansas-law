@@ -1,0 +1,3 @@
+# Sec. 11.97.050. Impoundment procedures—Nuisance vehicles.
+
+Whenever any vehicle is towed under the provisions of Sections 7.40.047 or 8.01.150 of this Code, and amendments thereto, disposition of such vehicle shall be in compliance with the procedures for impoundment, notice and public auction as set forth above, in compliance with K.S.A. 8-1102(a)(2), and amendments thereto. Following any sale by public auction of a vehicle determined to be a nuisance, the purchaser, or if none, the city, may obtain title to such vehicle pursuant to the procedures set forth in K.S.A. 12-1617e(b) and amendments thereto. (Ord. No. 45-321 § 5; Ord. No. 42-460 § 4)
