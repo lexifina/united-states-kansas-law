@@ -1,0 +1,7 @@
+# Sec. 16.22.350. Use of confidential material.
+
+Information and data on a user obtained from reports, questionnaires, permit applications, permits and monitoring programs and from inspections shall be available to the public without restriction unless the user specifically requests and is able to demonstrate to the satisfaction of the city that the release of such information would divulge information, processes or method of production entitled to protection as trade secrets of the user and qualifies for exemption from disclosure under the Kansas Open Records Acts. Such material exempt from disclosure shall be deemed confidential but shall be made available upon written request to governmental agencies for uses related to this chapter, the city’s NPDES permit, or the pretreatment program and shall be available for use by any state or federal agency in judicial review or enforcement proceedings involving the person furnishing the report. Wastewater constituents and characteristics will not be recognized as confidential information. Information, accepted by the city as confidential, shall not be transmitted to any governmental agency (excluding the approval authority who has immediate access to all information in the city’s possession regarding all pretreatment activities relative to this chapter) or to the general public by the city until and unless a ten-day notification is given to the user.
+
+(Ord. No. 43-772 § 4 (part); Ord. No. 41-354 § 37)
+
+---
