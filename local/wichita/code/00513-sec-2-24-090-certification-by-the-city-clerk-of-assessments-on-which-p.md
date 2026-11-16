@@ -1,0 +1,5 @@
+# Sec. 2.24.090. Certification by the city clerk of assessments on which payment has been deferred.
+
+Ordinances levying special assessments for the costs of improvements in an improvement district upon property for which the governing body has granted an indefinite deferral of payment shall state that such assessment is deferred indefinitely providing that eligibility criteria set out in Section 2.24.075 continue to be met. The city clerk will also file with the county register of deeds a notice stating that special assessments have been deferred and identifying the property. The city clerk shall, when certifying such special assessments to the county clerk, note thereon the words "payment deferred indefinitely." Such special assessments, when levied and certified, and if they become due upon change in property ownership to a noneligible owner or change in use of said property according to the schedule in Section 2.24.080 of this Code, shall be collected as other taxes.
+
+(Ord. No. 36-660 (part))
