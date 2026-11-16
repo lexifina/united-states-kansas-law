@@ -1,0 +1,12 @@
+# Sec. 20.08.130. Correctional placement residence—License—Appeals and hearings.
+
+(a) Appeals. Appeals may be taken to the city manager from the grant or denial of a license, from the interpretation of the license standards in a specific application, or from a decision to revoke a licensee by filing a notice with the city manager within twenty days of the decision to be appealed. The city manager shall appoint a three-person investigative committee to review the decision or decisions which have been appealed. The investigative committee shall designate one member as chairperson and shall hold a public hearing on all appeals after giving notice in writing to the applicant, person appealing, and any other person requesting such notice in writing. At the hearing, any interested party may appear in person or by its agent or attorney and present evidence. The rules of evidence prevailing in courts of law or equity shall not be controlling in hearing before the investigative committee.
+
+Within ten days of the hearing, the investigative committee will make a recommendation to the city manager to reverse or affirm, in whole or
+in part, or modify the grant or denial of a license, the interpretation of the license standards applicable to the appeal in question, or the decision to revoke a license hereunder. The city manager then has ten days to affirm, deny or modify the recommendation of the investigative committee, and shall communicate the decision in writing to the person who filed the appeal, and any other person requesting notice of the decision in writing.
+
+(b) Person Aggrieved. Any person aggrieved who may file an appeal under this section shall include, for purposes of this chapter, the applicant, any person impacted by a decision of the superintendent of central inspection or the city manager (which shall include at least persons within the calculation of notice requirements under the zoning code), and any governmental agency or official affected by such decision.
+
+(c) Appeal to City Council. Any person aggrieved by the decision of the city manager may file an appeal with the city clerk within ten days of the date of the decision. The city council shall hear the matter on the record and may reverse or affirm, in whole or in part, modify the grant or denial of a license or the interpretation of the license standards applicable to the appeal in question, or the decision to revoke a license hereunder. The decision of the city council shall be final.
+
+(Ord. No. 44-819 § 8)
