@@ -1,0 +1,3 @@
+# 1.7.1 Verizon Access to Equipment for Repair.
+
+Verizon will be given reasonable access to each of the Municipal Structures and the ROW for the purposes of routine installation, repair, maintenance or removal of its Equipment, Ground Equipment, and New Poles. If any such maintenance activities have the potential to result in an interruption of any City services at the Municipal Structure, Verizon shall provide the City with a minimum of three (3) days prior written notice of such activities. Such activities shall, to the extent feasible, be done with minimal impairment, interruption, or interference to City services. Notwithstanding the forgoing, Verizon shall have reasonable, unfettered 24/7 access to the ROW, 365 days a year.
