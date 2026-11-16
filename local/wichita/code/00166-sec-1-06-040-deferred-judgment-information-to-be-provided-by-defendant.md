@@ -1,0 +1,3 @@
+# Sec. 1.06.040. Deferred judgment—Information to be provided by defendant.
+
+The city attorney may require any defendant requesting deferred judgment to provide information regarding prior criminal charges, education, work experience and training, family, residence in the community, medical history, including any psychiatric or psychological treatment or counseling, and other information relating to the deferred judgment program. In all cases, the defendant shall be present and have the right to be represented by counsel at the deferred judgment conference with the city attorney. (Ord. No. 40-821 § 4)
