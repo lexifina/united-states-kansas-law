@@ -1,0 +1,31 @@
+# Section 4. Maintenance and repair.
+
+4.1 Electricity Use. Wildflower shall pay for the electricity and other utilities services it consumes in its operations at the rate charged by the servicing utility company.
+
+4.2 Maintenance and Repair. Wildflower shall, at Wildflower’s sole cost and expense, perform all maintenance and repairs reasonably needed to maintain the Network in good condition and neat and orderly appearance, and in compliance with all applicable Laws. In the event any part of the Network requires replacement because such part cannot be repaired, Wildflower shall, at Wildflower’s sole cost and expense, replace the irreparable part of the Network. Wildflower shall not cause rubbish, garbage or debris on or around its Network or the Facilities and shall not permit any rubbish, garbage or debris to accumulate on or around in any enclosed areas around the Facilities. If the City gives Wildflower written notice of a failure by Wildflower to maintain the Facilities, Wildflower shall use its best efforts to remedy such failure within forty-eight (48) hours after receipt of such written notice.
+
+4.3 Appearance. Wildflower shall cooperate with the City on all issues of aesthetics and appearance. Wildflower shall follow all legally binding City policies, state and local ordinances with respect to aesthetics. This includes, but is not limited to, historic site and/or locations of significant importance, in areas such as Downtown Old
+
+A-100.12
+Town and College Hill. All locations of DAS systems must be aesthetically approved by the City Engineering Department, in a manner consistent with other approvals within these Restrictions.
+
+4.4 Repair of ROW. Wildflower shall be responsible for any damage, ordinary wear and tear excepted, to street pavement, existing facilities and utilities, curbs, gutters, sidewalks, landscaping, and all other public or private facilities, to the extent caused by Wildflower’s construction, installation, maintenance, access, use, repair, replacement, relocation, or removal of the Network in the City’s ROW. Wildflower shall promptly repair such damage and return the City’s ROW and any affected adjacent property to a safe and satisfactory condition to the City in accordance with the City’s applicable street restoration standards or to the property owner if not the City. Wildflower’s obligations under this Section 4.4 shall survive for one (1) year past the completion of such reparation and restoration work and return of the affected part of the City’s ROW by Wildflower to the City.
+
+4.5 Bond. Wildflower shall provide a bond in an amount determined by the City to represent the estimated cost of Wildflower’s obligations under Sections 3 and 4 of this Agreement, which the City may require Wildflower to increase from time to time to reflect the reasonable estimated cost of performing such obligations, to secure performance of Wildflower’s obligations under Sections 3 and 4, not to exceed $100,000.
+
+Section 5. Taxes.
+
+5.1 Taxes. Wildflower agrees that it will be solely responsible for the payment of any and all applicable taxes, fees and assessments levied on its ownership, use and maintenance of the Network and this Agreement. Pursuant to Section 79-5(a)(26) of the Kansas Revenue and Taxation Code, the City hereby advises, and Wildflower recognizes and understands, that Wildflower’s use of the City’s ROW, the New Poles, and/or other non-ROW city property and facilities may create a possessory interest subject to real property taxation and that Wildflower may be subject to, and responsible for, the payment of real property taxes levied on such interest. Wildflower will cooperate with the Sedgwick County Assessor in providing any information necessary for the Assessor to make a property tax determination. Wildflower reserves the right to challenge any such assessment, and the City agrees to cooperate with Wildflower in connection with any such challenge.
+
+Section 6. Indemnification.
+
+6.1 Indemnity. Wildflower shall indemnify, defend, and hold harmless the City, its councilmembers, officers employees, agents, and contractors, from and against liability, claims, demands, losses, damages, fines, charges, penalties, administrative and judicial proceedings and orders, judgments, and the costs and expenses incurred in connection therewith, including reasonable attorneys’ fees and costs of defense to the extent resulting from activities undertaken by Wildflower pursuant to this Agreement, except to the extent arising from or caused by the gross negligence or willful misconduct of the City, its councilmembers, officers, employees, agents, or contractors. The City shall promptly notify Wildflower of any claim, action or proceeding covered by this Section 6.1.
+
+6.2 Waiver of Claims. Wildflower waives all claims, demands, causes of action, and rights it may assert against the City on account of any loss, damage, or injury to any portion of the Network, or any loss or degradation of the services provided by the Network resulting from any event or occurrence except for any loss, damage, or injury to any portion of the Network, or any loss or degradation of the services provided by the Network resulting from the gross negligence or willful misconduct of the City.
+
+6.3 Limitation of City’s Liability. The City will be liable, if at all, only for the cost of repair to damaged portions of the Facilities arising from the gross negligence or willful misconduct of City, its employees, agents, or contractors. The City, its agents, officers, employees, or contractors, shall not be liable for any damage from any cause whatsoever to the Facilities, specifically including, without limitation, damage, if any, resulting from the City’s maintenance operations adjacent to the Facilities or from vandalism or unauthor-
+
+A-100.13
+ized use of the Facilities, except to the extent such damage is caused by the gross negligence or willful misconduct of City, its agents, officers, employees or contractors. The City will in no event be liable for indirect or consequential damages.
+
+6.4 Limitation of Wildflower’s Liability. In no event shall Wildflower be liable for indirect or consequential damages in connection with or arising from this Agreement, or its use of the Network, New Poles, and ROW or other City real property.
