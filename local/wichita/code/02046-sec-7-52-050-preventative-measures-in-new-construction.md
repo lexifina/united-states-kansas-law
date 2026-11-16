@@ -1,0 +1,5 @@
+# Sec. 7.52.050. Preventative measures in new construction.
+
+The superintendent of central inspection shall evaluate the plans for the construction of new commercial and industrial buildings and require modifications as indicated in accordance with regulations for the prevention of starling, other blackbirds and pigeon roosting on buildings. The health officer shall require structural modifications of existing buildings in accordance with regulations to prevent starlings, other blackbirds and pigeons from roosting on such buildings. The Wichita-Sedgwick County department of community health and the department of public works are authorized to develop and adopt regulations for such structural features of new and existing commercial and industrial buildings designed to prevent the roosting of starlings, other blackbirds and pigeons. All such regulations shall be subject to the approval of the city council and shall be binding and effective when filed in the office of the city clerk.
+
+(Ord. No. 30-209 § 5)
