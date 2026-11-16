@@ -1,0 +1,7 @@
+# Sec. 16.22.330. Entrance to properties.
+
+The director and other duly authorized employees of the city, KDH&E, and EPA, bearing proper identification shall be permitted to enter a user’s premises for the purpose of inspection, observation, measurement, sampling and testing of wastewater in accordance with provisions of this chapter. Where a user has security measures in force which would require proper identification and clearance before entry onto the premises, the user shall make all necessary arrangements with their security personnel to ensure unrestricted access of authorized persons. Entry shall be made in such a manner as to cause minimal inconvenience to the persons in possession. In the event entry is denied or restricted, the director and/or duly authorized employees of the city shall obtain a search warrant for the purposes of this section from a court of competent jurisdiction. The director, his representatives, KDH&E and EPA shall have authority to inquire into any industrial process which is suspected of producing a solid, semisolid, or liquid waste in the user’s discharge to the POTW that may be a violation of this chapter. While performing the necessary work on private properties referred to in this section, the director or duly authorized employees of the city, KDH&E, and EPA shall observe all safety rules applicable to the premises established by the user.
+
+(Ord. No. 43-772 § 4 (part); Ord. No. 41-354 § 35)
+
+---
