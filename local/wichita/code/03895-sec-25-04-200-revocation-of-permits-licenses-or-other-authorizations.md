@@ -1,0 +1,5 @@
+# Sec. 25.04.200. Revocation of permits, licenses or other authorizations.
+
+Upon any substantial violation of the conditions of any permit, license, authorization or of any provisions of this chapter, the board of commissioners may, upon a hearing after five days' written notice by mail or personal service, to the permittee or licensee, or if the address of the permittee or licensee is unknown and the permittee or licensee cannot be found in the city, after the expiration of five days from the date of publication of notice of any such hearing in a newspaper authorized to publish legal notices in the city, revoke such permit, license or authorization; provided, however, that if in the judgment of the board of commissioners restitution is made for any damage occasioned by such violation together with adequate provisions to prevent any further violations by such permittee or licensee, the board of commissioners may waive revocation of any
+permit or license, but the same shall not affect any penalty otherwise provided for the violation of this chapter.
+(Ord. No. 37-873 § 21)
