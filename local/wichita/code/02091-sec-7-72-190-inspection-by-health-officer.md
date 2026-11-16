@@ -1,0 +1,5 @@
+# Sec. 7.72.190. Inspection by health officer.
+
+The manager of every regulated swimming pool, regulated spa pool, wading pool or other recreational water feature shall notify the health officer at the time of completion of construction to permit inspection of such regulated structures and equipment prior to being open for use by the public. No regulated swimming pool, regulated spa pool, wading pool or other recreational water feature shall be used by the public until such inspection has been made and full compliance with the requirements of these regulations has been met. The health officer is authorized to conduct additional inspections and obtain such water samples as he or she deems necessary to protect public health and insure continued compliance with all provisions of this chapter and shall have the right of entry at any reasonable hour to all regulated swimming pools, regulated spa pools, wading pools or other recreational water features for this purpose.
+
+(Ord. No. 46-592 § 1 (part))
