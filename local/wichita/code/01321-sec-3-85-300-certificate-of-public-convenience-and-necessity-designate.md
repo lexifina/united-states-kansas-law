@@ -1,0 +1,4 @@
+# Sec. 3.85.300. Certificate of public convenience and necessity—Designated supervisory agency may reduce number of limousines operating thereunder.
+
+The designated supervisory agency may, upon its own application or the application of other transportation system or charter limousine services operating within the corporate limits of the city, upon one week’s notice to all persons interested, hear evidence to determine whether or not the charter limousines operating in the city are more than sufficient for the public convenience and necessity of the city, and if upon the hearing of such evidence the designated supervisory agency finds that there are more charter limousines operating in the corporate limits of the city than are necessary for public convenience and necessity, the designated supervisory agency shall have the power to reduce the number of charter limousines operating under any certificate.
+(Ord. No. 36-326 (part))
