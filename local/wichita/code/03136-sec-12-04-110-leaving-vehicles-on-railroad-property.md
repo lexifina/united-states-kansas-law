@@ -1,0 +1,4 @@
+# Sec. 12.04.110. Leaving vehicles on railroad property.
+
+It is unlawful for any person to drive or leave an automobile, truck or other vehicle upon the property of any railroad company, railroad trustee or railroad terminal company (each hereinafter referred to as railroad), in any area not established as a public road or crossing including areas adjoining any passenger, freight or terminal station or depot: (1) Except for such time as may be reasonably necessary, (a) for the purpose of then transacting business with or serving such railroad or tenant of such railroad or United States mail or railway express agency, at or on such station or depot property; or (b) for the purpose of then becoming a passenger or then taking, meeting or receiving freight, baggage or passengers at such station or depot; and (2) Except that this section shall not apply to tenants occupying space in or on such railroad property.
+(Ord. No. 40-061 § 7)
