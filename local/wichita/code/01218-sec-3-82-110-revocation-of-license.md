@@ -1,0 +1,11 @@
+# Sec. 3.82.110. Revocation of license.
+
+The board of health, upon thirty days' notice of hearing, may suspend or revoke any license or certificate of convenience and necessity issued under the provisions of this chapter if the licensee has failed or neglected to comply with any of the terms of this chapter or has otherwise become ineligible to obtain a license under this chapter. The board may continue the hearing as in their discretion may be advisable to allow the licensee to comply with the terms of this chapter.
+
+The failure of any licensee to pay any judgment against him within ten days after such judgment becomes final, and is not superseded by a proper bond on appeal shall be grounds for the cancellation of all licenses issued to any such licensee.
+
+The cancellation, withdrawal, or other termination of any insurance policy or other type of assuring agreement, or failure to maintain the same in accordance with the provisions of this chapter shall automatically terminate the use of any medi-coach covered by such insurance policy.
+
+Any licensee who fails to render good service to the public after ten days' notice from the board of health of the failure to render good service to the public shall be subject to having its license and certificate of convenience and necessity suspended or revoked as herein provided.
+
+(Ord. No. 42-158 § 11)
