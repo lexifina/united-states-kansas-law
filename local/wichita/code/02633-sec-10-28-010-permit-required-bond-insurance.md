@@ -1,0 +1,6 @@
+# Sec. 10.28.010. Permit required—Bond—Insurance.
+
+Each person engaging in the business of mechanically washing or cleaning sidewalks shall first obtain a revocable permit from the city. Each applicant for a permit shall be required to provide a bond or insurance guaranteeing payment to the city for any and all damages to streets, pavement, sidewalks, curbs, gutters, trees, signs, meters, traffic devices and all other public improvements located on or adjacent to city sidewalks on which the person operates cleaning equipment. The bond or insurance will be in the amount of ten thousand dollars. In addition to the above, each applicant shall carry liability insurance naming the city of Wichita as an additional party insured with a requirement of ten days’ advance notice to the city for cancellation of the policy. The policy shall be in the amounts of twenty-five thousand dollars for one person, fifty thousand dollars for one accident or occurrence, five thousand dollars for property damage. The insurance shall provide that the City of Wichita shall be held harmless from any and all claims, actions, suits or demands for damages or injuries to persons or property which may be caused by the operation of cleaning equipment or negligent acts or omissions of any servant, agent or employee of the applicant.
+(Ord. No. 29-334 § 1)
+
+---
