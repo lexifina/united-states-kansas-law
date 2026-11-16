@@ -1,0 +1,5 @@
+# Sec. 3.93.200. Conditions relating to private property.
+
+If (1) a franchisee should in the course of the construction and/or reconstruction of the system elect to place underground facilities in the public utility easement on private property where there was, at the time of the franchisee’s election, space available for the installation of such plant within the right-of-way, and (2) a franchisee should fail, neglect or refuse to take pre-construction photography (or videography) of the condition of any private property upon which underground construction is to occur, a franchisee shall have the burden of proof as to the condition of the private property prior to the initiation of such construction in any subsequent complaint resolution, arbitration or judicial procedure between a franchisee and the private property owner. If a franchisee enters private property for the purposes of construction where there is no dedicated public easement, the franchisee shall first secure the private property owner’s written consent.
+
+(Ord. No. 44-845 § 3.16)
