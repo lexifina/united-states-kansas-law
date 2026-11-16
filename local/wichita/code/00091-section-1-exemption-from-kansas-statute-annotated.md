@@ -1,0 +1,3 @@
+# SECTION 1. Exemption from Kansas Statute Annotated.
+
+The City of Wichita, Kansas, a Council-Manager City of the first class, by the power vested in it by Article 12, Section 5, of the Constitution of the State of Kansas, hereby elects to exempt itself from, and makes inapplicable to it the provisions of Kansas Statutes Annotated Chapter 12, Article 22 "Parking Stations" and Chapter 13, Article 13c "Municipal Parking Authority" and amendments thereto, and provides substitute and additional provisions as hereinafter set forth in this charter ordinance. Such referenced provisions are either enactments or a part thereof which are applicable to this city, but are not applicable uniformly to all cities.
