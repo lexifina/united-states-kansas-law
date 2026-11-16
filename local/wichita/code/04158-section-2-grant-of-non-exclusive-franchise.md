@@ -1,0 +1,10 @@
+# Section 2. Grant of non-exclusive franchise.
+
+(a) There is hereby granted to Company, the non-exclusive right, privilege, and franchise to construct, maintain, extend, and operate its Facilities in and along the Right-of-Way of the City for the purpose of supplying natural gas to the City and the inhabitants and through City and beyond the limits thereof; to obtain natural gas from any source available; and to do all things necessary and proper to carry on the business of a natural gas utility for the full term of this franchise; subject to the terms and conditions herein. Nothing in this grant shall be construed to franchise or authorize the use of the Company's Facilities or the Right-of-Way, by the Company or others, for any purpose other than the provision of natural gas. The Company will not allow a subsidiary, affiliate, or a third party to acquire rights to occupy the Right-of-Way under this franchise; provided, that nothing in this section shall prevent Company from allowing the use of its Facilities by others when such use is compensated to the City under the provisions of this franchise.
+
+(b) Company shall not enter into or continue any arrangement by which natural gas owned by any party other than Company shall be transported, distributed, or sold through any portion of Company's Facilities in the Right-of-Way for delivery to any person within the City unless the City is compensated for such use by the Company, transporter, consumer, or some other party.
+
+(c) By this franchise, the Company is granted the authority to collect on behalf of the City the compensation to be made to the City by other parties using the Company's Facilities for Distribution of Transport Gas. The Company
+
+App. A-54
+agrees to collect such sums for the City and to submit such payments in the manner provided in Section 4. Nothing in this Section allowing the transportation of natural gas owned by others shall relieve Company from the responsibility of maintaining a franchise for the placement of its Facilities in the Right-of-Way.
