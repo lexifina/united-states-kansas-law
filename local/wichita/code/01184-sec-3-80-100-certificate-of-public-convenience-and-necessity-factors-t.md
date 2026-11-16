@@ -1,0 +1,4 @@
+# Sec. 3.80.100. Certificate of public convenience and necessity—Factors to be determined.
+
+For determining whether or not a certificate of public convenience and necessity shall be issued, the metropolitan transit authority shall take into consideration that the systems of transportation are rendering the service required to meet the needs of the public and whether or not persons in lawful operation of ambulances operating under a certificate and a license issued under the provisions of this chapter are capable of rendering service required to meet the needs of the public, the financial responsibility of the applicant, and all other facts which are necessary to determine whether or not public convenience and necessity requires the operation of additional ambulance service within the corporate limits of the city.
+(Ord. No. 34-115 § 4; Ord. No. 23-946 § 10)
