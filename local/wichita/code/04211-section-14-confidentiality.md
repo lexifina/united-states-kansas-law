@@ -1,0 +1,3 @@
+# SECTION 14. CONFIDENTIALITY.
+
+Information provided to the City under K.S.A. 2017 Supp. 12-2001, and amendments thereto, shall be governed by confidentiality procedures in compliance with K.S.A. 45-215 and K.S.A. 66-1220a, et seq., and amendments thereto. Grantee agrees to indemnify and hold the City harmless from any and all penalties or costs, including attorney’s fees, arising from the actions of Grantee, or of the City at the written request of Grantee, in seeking to safeguard the confidentiality of information provided by Grantee to the City under this Contract franchise.
