@@ -1,0 +1,5 @@
+# Sec. 3.80.120. Duties of director of community health.
+
+The director of community health shall inspect or cause to be inspected the vehicles and premises designated in the application hereunder and shall certify his approval to the metropolitan transit authority when he finds that such vehicles and premises are suitable from the standpoint of health and sanitation for the conduct of an ambulance business and that all state laws and local ordinances relating to health and sanitation have been complied with. Upon the issuance of a license and a certificate of necessity as herein provided the applicant, the director of community health shall, at least once each three months, cause an inspection to be made of the ambulances operated by the licensee and the premises used by the licensee in its operation of an ambulance business to determine that from the standpoint of health and sanitation that the vehicles and premises are suitable for the conduct of an ambulance business.
+
+(Ord. No. 34-115 § 5; Ord. No. 23-946 § 12)
