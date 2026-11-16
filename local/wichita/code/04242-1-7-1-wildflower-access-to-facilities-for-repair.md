@@ -1,0 +1,3 @@
+# 1.7.1 Wildflower Access to Facilities for Repair.
+
+Wildflower will be given reasonable access to each of the Facilities in the City ROW or City owned property for the purposes of routine installation, repair, maintenance or removal of Facilities. If any such maintenance activities have the potential to result in an interruption of any City services at the Facility, Wildflower shall provide the City with a minimum of three (3) days prior written notice of such maintenance activities. Such maintenance activities shall, to the extent feasible, be done with minimal impairment, interruption, or interference to City services.
