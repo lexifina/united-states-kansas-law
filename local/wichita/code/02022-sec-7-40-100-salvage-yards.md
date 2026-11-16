@@ -1,0 +1,5 @@
+# Sec. 7.40.100. Salvage yards.
+
+All salvage yards shall be located on premises as provided for in the city zoning regulations. All rackable salvage materials shall be stored on racks or in bins with at least eighteen inches of clearance between the bottom of the rack or bin and the ground and a width of forty-eight inches or less. No rack or bin shall be closer than forty-eight inches to a wall, fence or adjacent bin or rack. Non-rackable materials shall be stored with an exposed perimeter or in a manner specified by the health officer to prevent rodent harborage and breeding. All ground surface except lawn areas shall be kept free of all grasses and weeds, using soil sterilants, herbicides and/or other effective methods. An effective, continuous rodent poisoning, using anticoagulant rodenticides or other effective methods, shall be maintained at all salvage yards. Any person not complying with the provisions of the chapter shall be ineligible to receive a city license to conduct or carry on his business under provisions of Chapters 3.44 and 3.48 of this Code.
+
+(Ord. No. 29-880 § 6; prior Ord. No. 27-901 § 10)
