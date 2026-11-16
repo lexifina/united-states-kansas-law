@@ -1,0 +1,3 @@
+# Sec. 3.85.160. Construction of limousines.
+
+Every vehicle used and operated on the streets of the city as a charter limousine must be a specially factory-constructed luxury motor vehicle made to accommodate a maximum of nine persons including the driver. This type of vehicle shall be equipped with no fewer than four nor more than six doors opening directly into the seats to be used by the occupants, and each of which shall have a knob or handle on the inside of the compartment in which occupants are carried by which such door or doors are closed and may be easily opened from the inside as well as from the outside. (Ord. No. 35-818 (part))
