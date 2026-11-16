@@ -1,0 +1,20 @@
+# Sec. 16.20.090. Notices of violations and hearings thereon.
+
+(a) NOTICE OF VIOLATION. Whenever the director of public health or his authorized representative determines that there has been a violation of any provision of this chapter, or of any rule or regulation adopted pursuant thereto, he shall give notice of such alleged violation to the person or persons responsible therefor as hereinafter provided. Such notice shall:
+
+(1) Be in writing over the signature of the director of public health or his authorized representative;
+
+(2) Particularize the violation or violations alleged to exist or to have been committed;
+
+(3) Provide a reasonable time for the correction of the violations particularized; and
+
+(4) Be addressed to and served upon the owner of the property or the occupant of the premises (if the occupant is or may be responsible for the violations found to exist); provided, that such notice shall be deemed to be properly served upon such owner or occupant if a copy is served upon him personally or if a copy thereof is sent by certified or registered mail to his last known post office address. Any such notice may contain an outline of remedial action which, if taken, will effect correction of the particularized alleged violations.
+
+(b) HEARING GRANTED ON PETITION; NOTICE AND TIME OF HEARING. Any person affected by any notice which has been served upon him in connection with the enforcement of an provision of this chapter, or of any rule or regulation adopted pursuant thereto, who is aggrieved thereby, and who believes the same to be contrary to the ordinances or the regulations of the city, may request and shall be granted a hearing on the matter complained of before the director of public health or his designated representative; provided, that such person shall file in the office of the director of public health a brief statement of the grounds therefor, within fifteen days after the notice was served or received by him. Upon receipt of such petition the director of public health or his designated representative shall set a time and place for such hearing and shall given the petitioner written notice thereof. At such hearing, the petitioner shall be afforded an opportunity to be heard and show cause why such notice should be modified or withdrawn. The hearing shall be commenced within not more than fifteen days after the day on which the petition is filed; provided, that upon the application of the petitioner, the date of the hearing may be postponed for a reasonable time beyond such fifteen-day period, and in the judgment of the director of public health or his designated representative the petitioner has submitted a good and sufficient reason for such postponement.
+
+(c) WHEN NOTICES DEEMED FINAL ORDERS. At such hearing, the director of public health or his designated representative may sustain, modify or withdraw the notice, depending upon his finding as to whether the provisions of this chapter and of the rules and regulations adopted pursuant thereto have been complied
+with. If the director of public health or his designated representative sustains or modifies such notice, it shall be deemed to be a final order; provided, that any notice served pursuant to subsection (a) of this section shall become a final order if a written petition for a hearing is not filed in the office of the director of public health within fifteen days after such notice is served or received by the person upon which the same is served.
+
+(d) WHEN PERMITS SUSPENDED BY NOTICES DEEMED REVOKED. After hearing in the case of any notice suspending the discharge permit required by this chapter and such notice has been sustained by the director of public health or his designated representative the permit shall be deemed to have been revoked; provided, that any such permit which has been suspended by a notice shall be deemed to be revoked if a petition for a hearing is not filed in the office of the director of public health within fifteen days after such notice is served or received.
+
+(Ord. No. 23-136 § 8)
