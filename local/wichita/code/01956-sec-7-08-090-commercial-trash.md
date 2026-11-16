@@ -1,0 +1,7 @@
+# Sec. 7.08.090. Commercial trash.
+
+The occupant(s) of each premises producing commercial trash shall provide and store all such trash produced thereon in suitable containers or facilities. Such containers or facilities shall consist of individual covered containers (lids or covers maintained in place) of such material and design as approved by the health officer and/or containerized unit(s) or a totally enclosed facility constructed of masonry, concrete or metal. Such storage containers or facilities may also be used to store industrial solid waste and shall have sufficient capacity to contain all solid waste produced on the premises between collection and shall be maintained so as to prevent littering, fly or mosquito production, rodent harborage, odors or other nuisances. The occupant of each premises producing commercial trash shall arrange for all such stored trash to be collected by a solid waste collector using a solid waste collection vehicle licensed by the City of Wichita for such collection service at least once each week or at more frequent intervals so as to prevent nuisances as determined by the health officer. The solid waste collector shall dispose of such trash at a sanitary landfill or at another licensed solid waste processing or licensed disposal facility.
+
+Any solid waste collector may offer collection service for commercial trash in accordance with a schedule of charges such collector determines to be appropriate.
+
+(Ord. No. 45-723 § 1 (part); Ord. No. 35-870 (part))
