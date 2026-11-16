@@ -1,0 +1,3 @@
+# Sec. 3.93.050. Registration.
+
+All providers of communications services that intend to place facilities in the right-of-way shall register with the city engineer. Such providers shall be required to obtain a franchise, license, or other permit to use the right-of-way in the manner provided by this chapter, a right-of-way management ordinance, or other provisions of this Code. Such registration shall be in such form as may reasonably be required by the city engineer. After the receipt of a completed registration, the city shall determine the type of application required of the provider. (Ord. No. 44-845 § 3.1)
