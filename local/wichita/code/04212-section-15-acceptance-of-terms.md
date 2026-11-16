@@ -1,0 +1,3 @@
+# SECTION 15. ACCEPTANCE OF TERMS.
+
+Grantee shall have sixty (60) days after the final passage and approval of this Contract franchise to file with the City Clerk its acceptance in writing of the provisions, terms and conditions of this Contract franchise, which acceptance shall be duly acknowledged before some officer authorized by law to administer oaths; and when so accepted, this Contract franchise and acceptance shall constitute a contract between the City and Grantee subject to the provisions of the laws of the State of Kansas, and shall be deemed effective on the later of the date Grantee files acceptance with the City or publication of this Contract franchise in accordance with Statute (the "Effective Date").
