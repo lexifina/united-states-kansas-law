@@ -1,0 +1,5 @@
+# Sec. 16.20.100. Summary orders in cases of emergencies and hearings on such orders.
+
+Notwithstanding the other provisions of this chapter, whenever the director of public health or his designated representative finds that an emergency exists by reason of the discharging of any sewage, industrial wastes or waste water which requires immediate action to protect the public health, he may, without notice or hearing, issue an order reciting the existence of such emergency and requiring that appropriate action be taken to meet the emergency so found. Any such order shall be effective immediately upon service of the same, and any person to whom such an order is directed shall comply therewith immediately; provided, that upon petition to the director of public health or his designated representative an opportunity for a hearing shall be afforded as soon as possible. After such hearing, depending upon his findings as to whether the provisions of this chapter and of the rules and regulations adopted pursuant thereto have been complied with, the director or his representative shall continue such order in effect, or modify it, or revoke it.
+
+(Ord. No. 23-136 § 9)
