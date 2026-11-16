@@ -1,0 +1,7 @@
+# Section 18. Right of Inspection.
+
+(a) At all reasonable times, the Grantee shall permit any duly authorized representative of the City to examine all property of the Grantee, together with any appurtenant property of the Grantee situated within or without the City, and to examine and transcribe any and all maps and other records kept or maintained by the Grantee or under its control which deal with the operations, affairs, transactions, or property of the Grantee with respect to its franchise. If any such maps or records are not kept in the City, or upon reasonable request made available in the City, and if the Council shall determine that an examination thereof is necessary or appropriate, then all travel and maintenance expense necessarily incurred in making such examination shall be paid by Grantee.
+
+(b) The Grantee shall prepare and furnish to the City Engineer and the City Manager at the times and in the form prescribed by either of said officers, such reports with respect to its operations, affairs, transactions or property, as may be reasonably necessary or appropriate to the performance of any of the rights, functions, or duties of the City or any of its officers in connection with the franchise.
+
+(c) The Grantee shall file with the City Engineer, on or before the last day in March of each year, a current map or set of maps drawn to scale, showing all cable system equipment installed and in place in street rights-of-way and other public places of the City.
