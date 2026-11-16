@@ -1,0 +1,5 @@
+# Sec. 16.22.180. Permit issuance.
+
+If, after examining the information contained in the wastewater discharge permit application, it is determined by the director that the characteristics of the existing or proposed discharge do not conflict with the provisions of this chapter and the permit fee is paid, a discharge permit shall be issued allowing the discharge of such wastes into the city sewers. Each discharge permit shall be issued for a time not longer than five years from the date of the permit. The user shall apply for permit reissuance a minimum of ninety days prior to the expiration of the user’s existing permit. The terms and conditions of the permit may be subject to modification by the city during the term of the permit as limitations or requirements as identified in this chapter are modified or other just causes exist. The user shall be informed of any proposed changes in his permit at least thirty days prior to the effective date of change. Any changes or new conditions in the permit shall include a reasonable time schedule for compliance.
+
+(Ord. No. 43-772 § 4 (part); Ord. No. 41-354 § 19)
