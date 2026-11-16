@@ -1,0 +1,6 @@
+# Sec. 3.07.110. Examination of application by city council.
+
+If an application for a license is in proper form and accompanied by the license fee as provided for in Section 3.07.050, the city council shall, after review and recommendation by the city manager, examine the application. If the applicant is fully
+qualified pursuant to the guidelines set forth in this chapter, the city council shall issue a license to the applicant within thirty days from the date of the filing of the application. If the city council fails to act on the application within thirty days after it is filed, it shall be deemed granted. If the city council denies the application within thirty days of the filing of the application, the application is deemed finally denied and the same application may not be made within one year unless there are changed circumstances. If the council denies the application, the applicant may appeal the denial pursuant to the provisions of K.S.A. 60-2101(d), and amendments thereto, within thirty days of the denial. If an application is denied by the city council over thirty days after it is filed, the denial shall be of no effect except that this provision is not intended to limit the ability of the city council to revoke the license for any of the reasons in Section 3.07.120 of this Code.
+
+(Ord. No. 42-269 § 11)
